@@ -1,0 +1,956 @@
+nohup: ignoring input
+[youtube] Extracting URL: https://youtu.be/2g9tEruVNOY
+[youtube] 2g9tEruVNOY: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] 2g9tEruVNOY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/jQHEq2QpZH4
+[youtube] jQHEq2QpZH4: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] jQHEq2QpZH4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/SHVvZz55HCs
+[youtube] SHVvZz55HCs: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] SHVvZz55HCs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/c47-ikFd_6U
+[youtube] c47-ikFd_6U: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] c47-ikFd_6U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/L2JEDnHhl7k
+[youtube] L2JEDnHhl7k: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] L2JEDnHhl7k: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/FGoxZwHhS0k
+[youtube] FGoxZwHhS0k: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] FGoxZwHhS0k: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/1jE_4-53_6A
+[youtube] 1jE_4-53_6A: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] 1jE_4-53_6A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[INFO] Pastor: Kumuyi | Manifest: tools/manifests/Kumuyi.jsonl
+[INFO] Processed log: tools/logs/processed_kumuyi.log | Archive: tools/logs/yt_archive_kumuyi.txt
+[INFO] Mode: both
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/2g9tEruVNOY
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/2g9tEruVNOY
+[ERR] yt-dlp failed for https://youtu.be/2g9tEruVNOY?si=izb8N9BVbX50NF4t
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/2g9tEruVNOY']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/jQHEq2QpZH4
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/jQHEq2QpZH4
+[ERR] yt-dlp failed for https://youtu.be/jQHEq2QpZH4?si=dP-GvtMrjR0-38lD
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/jQHEq2QpZH4']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/SHVvZz55HCs
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/SHVvZz55HCs
+[ERR] yt-dlp failed for https://youtu.be/SHVvZz55HCs?si=3Zcfy89m9lrr5uVj
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/SHVvZz55HCs']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/c47-ikFd_6U
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/c47-ikFd_6U
+[ERR] yt-dlp failed for https://youtu.be/c47-ikFd_6U?si=UUAqmh2ir_BsnwrB
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/c47-ikFd_6U']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/L2JEDnHhl7k
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/L2JEDnHhl7k
+[ERR] yt-dlp failed for https://youtu.be/L2JEDnHhl7k?si=oKwnY22lQ-VJDlv4
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/L2JEDnHhl7k']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/FGoxZwHhS0k
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/FGoxZwHhS0k
+[ERR] yt-dlp failed for https://youtu.be/FGoxZwHhS0k?si=QkAL_AcvgSIFo3p_
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/FGoxZwHhS0k']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/1jE_4-53_6A
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/1jE_4-53_6A
+[ERR] yt-dlp failed for https://youtu.be/1jE_4-53_6A?si=OzSCtrpXKHHjr2np
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/1jE_4-53_6A']' returned non-zero exit status 1.[youtube] Extracting URL: https://youtu.be/K8mgzILwTkg
+[youtube] K8mgzILwTkg: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] K8mgzILwTkg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/aDRG1mVRMnc
+[youtube] aDRG1mVRMnc: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] aDRG1mVRMnc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/GdEeoMpIh44
+[youtube] GdEeoMpIh44: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] GdEeoMpIh44: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/ZMpjSVkWtPU
+[youtube] ZMpjSVkWtPU: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] ZMpjSVkWtPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/yNssmT5lIQ8
+[youtube] yNssmT5lIQ8: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] yNssmT5lIQ8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/je1S4_v4lpw
+[youtube] je1S4_v4lpw: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] je1S4_v4lpw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/Azuwi66S2b4
+[youtube] Azuwi66S2b4: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] Azuwi66S2b4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/K8mgzILwTkg
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/K8mgzILwTkg
+[ERR] yt-dlp failed for https://youtu.be/K8mgzILwTkg?si=D4KnqsNFp2aAzML8
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/K8mgzILwTkg']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/aDRG1mVRMnc
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/aDRG1mVRMnc
+[ERR] yt-dlp failed for https://youtu.be/aDRG1mVRMnc?si=ijeglIxMbLzGnUsS
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/aDRG1mVRMnc']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/GdEeoMpIh44
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/GdEeoMpIh44
+[ERR] yt-dlp failed for https://youtu.be/GdEeoMpIh44?si=AH1p2GU12-V1BFG_
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/GdEeoMpIh44']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/ZMpjSVkWtPU
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/ZMpjSVkWtPU
+[ERR] yt-dlp failed for https://youtu.be/ZMpjSVkWtPU?si=2DghjsVh0LF1fzD9
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/ZMpjSVkWtPU']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/yNssmT5lIQ8
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/yNssmT5lIQ8
+[ERR] yt-dlp failed for https://youtu.be/yNssmT5lIQ8?si=ZvEtbE7lBH2J4sMg
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/yNssmT5lIQ8']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/je1S4_v4lpw
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/je1S4_v4lpw
+[ERR] yt-dlp failed for https://youtu.be/je1S4_v4lpw?si=xvbWy9ZFPT4B1TVi
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/je1S4_v4lpw']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/Azuwi66S2b4
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/Azuwi66S2b4
+[ERR] yt-dlp failed for https://youtu.be/Azuwi66S2b4?si=_fW3VrZxkDYNWyY2
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/Azuwi66S2b4']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/UAZjOLB3c6U[youtube] Extracting URL: https://youtu.be/UAZjOLB3c6U
+[youtube] UAZjOLB3c6U: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] UAZjOLB3c6U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/WMzjyAuwFZU
+[youtube] WMzjyAuwFZU: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] WMzjyAuwFZU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/LYrA_2FlRkQ
+[youtube] LYrA_2FlRkQ: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] LYrA_2FlRkQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/niLP7m4d_ZQ
+[youtube] niLP7m4d_ZQ: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] niLP7m4d_ZQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/2eVxBUBhN5E
+[youtube] 2eVxBUBhN5E: Downloading webpage
+WARNING: [youtube] 2eVxBUBhN5E: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+[info] 2eVxBUBhN5E: Downloading 1 format(s): 18
+[info] Writing video metadata as JSON to: tools/audio/kumuyi/Youtube_2eVxBUBhN5E_The_Speech_of_Saints_in_Christ_without_Swearing_Workers_Training_Pastor_W.F_Kumu.info.json
+[download] Sleeping 5.00 seconds as required by the site...
+[download] Destination: tools/audio/kumuyi/Youtube_2eVxBUBhN5E_The_Speech_of_Saints_in_Christ_without_Swearing_Workers_Training_Pastor_W.F_Kumu.mp4
+[download]   0.0% of  289.86MiB at  Unknown B/s ETA Unknown[download]   0.0% of  289.86MiB at    2.85MiB/s ETA 01:42  [download]   0.0% of  289.86MiB at    4.85MiB/s ETA 00:59[download]   0.0% of  289.86MiB at    8.12MiB/s ETA 00:35[download]   0.0% of  289.86MiB at   14.25MiB/s ETA 00:20[download]   0.0% of  289.86MiB at   24.64MiB/s ETA 00:11[download]   0.0% of  289.86MiB at   30.54MiB/s ETA 00:09[download]   0.1% of  289.86MiB at   39.93MiB/s ETA 00:07[download]   0.2% of  289.86MiB at   48.35MiB/s ETA 00:05[download]   0.3% of  289.86MiB at   62.30MiB/s ETA 00:04[download]   0.7% of  289.86MiB at   12.37MiB/s ETA 00:23[download]   1.4% of  289.86MiB at   11.52MiB/s ETA 00:24[download]   2.8% of  289.86MiB at   11.13MiB/s ETA 00:25[download]   3.4% of  289.86MiB at   13.36MiB/s ETA 00:20[download]   3.4% of  289.86MiB at  Unknown B/s ETA Unknown[download]   3.4% of  289.86MiB at    2.66MiB/s ETA 01:45  [download]   3.4% of  289.86MiB at    5.07MiB/s ETA 00:55[download]   3.4% of  289.86MiB at    9.46MiB/s ETA 00:29[download]   3.4% of  289.86MiB at   13.21MiB/s ETA 00:21[download]   3.4% of  289.86MiB at   24.33MiB/s ETA 00:11[download]   3.4% of  289.86MiB at   26.70MiB/s ETA 00:10[download]   3.5% of  289.86MiB at    1.03MiB/s ETA 04:32[download]   3.5% of  289.86MiB at    2.04MiB/s ETA 02:17[download]   3.7% of  289.86MiB at    4.00MiB/s ETA 01:09[download]   4.1% of  289.86MiB at    7.72MiB/s ETA 00:36[download]   4.8% of  289.86MiB at    9.70MiB/s ETA 00:28[download]   6.1% of  289.86MiB at    6.93MiB/s ETA 00:39[download]   6.7% of  289.86MiB at    7.65MiB/s ETA 00:35[download]   6.7% of  289.86MiB at  Unknown B/s ETA Unknown[download]   6.7% of  289.86MiB at  Unknown B/s ETA Unknown[download]   6.7% of  289.86MiB at  Unknown B/s ETA Unknown[download]   6.7% of  289.86MiB at   12.82MiB/s ETA 00:21  [download]   6.7% of  289.86MiB at   22.74MiB/s ETA 00:11[download]   6.8% of  289.86MiB at   20.76MiB/s ETA 00:13[download]   6.8% of  289.86MiB at   32.22MiB/s ETA 00:08[download]   6.8% of  289.86MiB at   39.01MiB/s ETA 00:06[download]   6.9% of  289.86MiB at    1.25MiB/s ETA 03:36[download]   7.1% of  289.86MiB at    2.46MiB/s ETA 01:49[download]   7.4% of  289.86MiB at    4.81MiB/s ETA 00:55[download]   8.1% of  289.86MiB at    7.37MiB/s ETA 00:36[download]   9.5% of  289.86MiB at    7.68MiB/s ETA 00:34[download]  10.1% of  289.86MiB at    7.23MiB/s ETA 00:36[download]  10.1% of  289.86MiB at  Unknown B/s ETA Unknown[download]  10.1% of  289.86MiB at    2.29MiB/s ETA 01:54  [download]  10.1% of  289.86MiB at    4.66MiB/s ETA 00:55[download]  10.1% of  289.86MiB at    8.94MiB/s ETA 00:29[download]  10.1% of  289.86MiB at   12.77MiB/s ETA 00:20[download]  10.1% of  289.86MiB at   21.91MiB/s ETA 00:11[download]  10.1% of  289.86MiB at   26.96MiB/s ETA 00:09[download]  10.1% of  289.86MiB at   31.49MiB/s ETA 00:08[download]  10.2% of  289.86MiB at   49.94MiB/s ETA 00:05[download]  10.4% of  289.86MiB at   10.73MiB/s ETA 00:24[download]  10.7% of  289.86MiB at   19.46MiB/s ETA 00:13[download]  11.4% of  289.86MiB at    6.64MiB/s ETA 00:38[download]  12.8% of  289.86MiB at    8.20MiB/s ETA 00:30[download]  13.5% of  289.86MiB at    9.08MiB/s ETA 00:27[download]  13.5% of  289.86MiB at   86.74KiB/s ETA 49:23[download]  13.5% of  289.86MiB at  249.78KiB/s ETA 17:08[download]  13.5% of  289.86MiB at  572.37KiB/s ETA 07:28[download]  13.5% of  289.86MiB at    1.17MiB/s ETA 03:33[download]  13.5% of  289.86MiB at    2.08MiB/s ETA 02:00[download]  13.5% of  289.86MiB at    2.24MiB/s ETA 01:51[download]  13.5% of  289.86MiB at    3.02MiB/s ETA 01:22[download]  13.6% of  289.86MiB at    4.55MiB/s ETA 00:55[download]  13.7% of  289.86MiB at    7.39MiB/s ETA 00:33[download]  13.8% of  289.86MiB at    3.89MiB/s ETA 01:04[download]  14.2% of  289.86MiB at    7.31MiB/s ETA 00:34[download]  14.9% of  289.86MiB at    5.81MiB/s ETA 00:42[download]  16.2% of  289.86MiB at    7.42MiB/s ETA 00:32[download]  16.9% of  289.86MiB at    7.48MiB/s ETA 00:32[download]  16.9% of  289.86MiB at  Unknown B/s ETA Unknown[download]  16.9% of  289.86MiB at    2.87MiB/s ETA 01:24  [download]  16.9% of  289.86MiB at    5.76MiB/s ETA 00:41[download]  16.9% of  289.86MiB at   10.67MiB/s ETA 00:22[download]  16.9% of  289.86MiB at   13.83MiB/s ETA 00:17[download]  16.9% of  289.86MiB at   24.62MiB/s ETA 00:09[download]  16.9% of  289.86MiB at   30.53MiB/s ETA 00:07[download]  17.0% of  289.86MiB at   35.01MiB/s ETA 00:06[download]  17.0% of  289.86MiB at   51.57MiB/s ETA 00:04[download]  17.2% of  289.86MiB at   52.77MiB/s ETA 00:04[download]  17.6% of  289.86MiB at   17.18MiB/s ETA 00:13[download]  18.3% of  289.86MiB at   10.28MiB/s ETA 00:23[download]  19.6% of  289.86MiB at    8.94MiB/s ETA 00:26[download]  20.2% of  289.86MiB at    9.04MiB/s ETA 00:25[download]  20.2% of  289.86MiB at  Unknown B/s ETA Unknown[download]  20.2% of  289.86MiB at  Unknown B/s ETA Unknown[download]  20.2% of  289.86MiB at    6.06MiB/s ETA 00:38  [download]  20.2% of  289.86MiB at   11.23MiB/s ETA 00:20[download]  20.2% of  289.86MiB at   20.60MiB/s ETA 00:11[download]  20.2% of  289.86MiB at   30.18MiB/s ETA 00:07[download]  20.2% of  289.86MiB at   29.52MiB/s ETA 00:07[download]  20.2% of  289.86MiB at   48.14MiB/s ETA 00:04[download]  20.3% of  289.86MiB at   60.23MiB/s ETA 00:03[download]  20.5% of  289.86MiB at   65.40MiB/s ETA 00:03[download]  20.8% of  289.86MiB at    5.66MiB/s ETA 00:40[download]  21.5% of  289.86MiB at    5.38MiB/s ETA 00:42[download]  22.9% of  289.86MiB at    6.56MiB/s ETA 00:34[download]  23.6% of  289.86MiB at    6.73MiB/s ETA 00:32[download]  23.6% of  289.86MiB at   40.15KiB/s ETA 01:34:11[download]  23.6% of  289.86MiB at  118.18KiB/s ETA 31:59   [download]  23.6% of  289.86MiB at  272.68KiB/s ETA 13:51[download]  23.6% of  289.86MiB at  575.42KiB/s ETA 06:34[download]  23.6% of  289.86MiB at  418.97KiB/s ETA 09:01[download]  23.6% of  289.86MiB at  416.74KiB/s ETA 09:04[download]  23.6% of  289.86MiB at  406.58KiB/s ETA 09:17[download]  23.7% of  289.86MiB at  410.75KiB/s ETA 09:11[download]  23.8% of  289.86MiB at  433.83KiB/s ETA 08:41[download]  23.9% of  289.86MiB at  486.97KiB/s ETA 07:43[download]  24.1% of  289.86MiB at  588.35KiB/s ETA 06:22[download]  24.4% of  289.86MiB at  578.15KiB/s ETA 06:28[download]  24.6% of  289.86MiB at  577.15KiB/s ETA 06:27[download]  24.8% of  289.86MiB at  635.68KiB/s ETA 05:51[download]  25.2% of  289.86MiB at  808.45KiB/s ETA 04:34[download]  26.0% of  289.86MiB at    1.15MiB/s ETA 03:07[download]  27.0% of  289.86MiB at    1.55MiB/s ETA 02:16[download]  27.0% of  289.86MiB at  597.82KiB/s ETA 06:03[download]  27.0% of  289.86MiB at    1.43MiB/s ETA 02:28[download]  27.0% of  289.86MiB at    2.96MiB/s ETA 01:11[download]  27.0% of  289.86MiB at    5.63MiB/s ETA 00:37[download]  27.1% of  289.86MiB at   10.42MiB/s ETA 00:20[download]  27.1% of  289.86MiB at   18.40MiB/s ETA 00:11[download]  27.1% of  289.86MiB at   25.07MiB/s ETA 00:08[download]  27.1% of  289.86MiB at   36.81MiB/s ETA 00:05[download]  27.2% of  289.86MiB at   54.68MiB/s ETA 00:03[download]  27.4% of  289.86MiB at   74.99MiB/s ETA 00:02[download]  27.7% of  289.86MiB at    8.12MiB/s ETA 00:25[download]  28.4% of  289.86MiB at    9.23MiB/s ETA 00:22[download]  29.8% of  289.86MiB at   10.26MiB/s ETA 00:19[download]  30.4% of  289.86MiB at   12.14MiB/s ETA 00:16[download]  30.4% of  289.86MiB at  420.99KiB/s ETA 08:12[download]  30.4% of  289.86MiB at    1.06MiB/s ETA 03:10[download]  30.4% of  289.86MiB at    2.32MiB/s ETA 01:26[download]  30.4% of  289.86MiB at    4.73MiB/s ETA 00:42[download]  30.4% of  289.86MiB at    9.26MiB/s ETA 00:21[download]  30.4% of  289.86MiB at   14.86MiB/s ETA 00:13[download]  30.4% of  289.86MiB at   16.93MiB/s ETA 00:11[download]  30.4% of  289.86MiB at   26.67MiB/s ETA 00:07[download]  30.5% of  289.86MiB at   33.81MiB/s ETA 00:05[download]  30.7% of  289.86MiB at   50.29MiB/s ETA 00:03[download]  31.0% of  289.86MiB at   69.68MiB/s ETA 00:02[download]  31.7% of  289.86MiB at    9.66MiB/s ETA 00:20[download]  33.1% of  289.86MiB at    9.71MiB/s ETA 00:19[download]  33.7% of  289.86MiB at   11.59MiB/s ETA 00:16[download]  33.7% of  289.86MiB at  679.68KiB/s ETA 04:50[download]  33.7% of  289.86MiB at    1.60MiB/s ETA 02:00[download]  33.7% of  289.86MiB at    3.11MiB/s ETA 01:01[download]  33.7% of  289.86MiB at    5.86MiB/s ETA 00:32[download]  33.7% of  289.86MiB at   10.93MiB/s ETA 00:17[download]  33.7% of  289.86MiB at   20.34MiB/s ETA 00:09[download]  33.8% of  289.86MiB at   29.06MiB/s ETA 00:06[download]  33.8% of  289.86MiB at   34.31MiB/s ETA 00:05[download]  33.9% of  289.86MiB at    3.98MiB/s ETA 00:48[download]  34.1% of  289.86MiB at    7.66MiB/s ETA 00:24[download]  34.4% of  289.86MiB at   14.00MiB/s ETA 00:13[download]  35.1% of  289.86MiB at    9.97MiB/s ETA 00:18[download]  36.5% of  289.86MiB at   11.81MiB/s ETA 00:15[download]  37.0% of  289.86MiB at   11.03MiB/s ETA 00:16[download]  37.0% of  289.86MiB at  528.85KiB/s ETA 05:54[download]  37.0% of  289.86MiB at    1.31MiB/s ETA 02:19[download]  37.0% of  289.86MiB at    2.84MiB/s ETA 01:04[download]  37.0% of  289.86MiB at    5.68MiB/s ETA 00:32[download]  37.0% of  289.86MiB at   10.45MiB/s ETA 00:17[download]  37.0% of  289.86MiB at   15.44MiB/s ETA 00:11[download]  37.1% of  289.86MiB at   22.07MiB/s ETA 00:08[download]  37.1% of  289.86MiB at   34.10MiB/s ETA 00:05[download]  37.2% of  289.86MiB at   51.84MiB/s ETA 00:03[download]  37.4% of  289.86MiB at    8.27MiB/s ETA 00:21[download]  37.7% of  289.86MiB at   15.37MiB/s ETA 00:11[download]  38.4% of  289.86MiB at   10.11MiB/s ETA 00:17[download]  39.8% of  289.86MiB at   11.86MiB/s ETA 00:14[download]  40.4% of  289.86MiB at   12.17MiB/s ETA 00:14[download]  40.4% of  289.86MiB at  Unknown B/s ETA Unknown[download]  40.4% of  289.86MiB at    2.14MiB/s ETA 01:21  [download]  40.4% of  289.86MiB at    4.23MiB/s ETA 00:40[download]  40.4% of  289.86MiB at    7.74MiB/s ETA 00:22[download]  40.4% of  289.86MiB at   14.27MiB/s ETA 00:12[download]  40.4% of  289.86MiB at   20.91MiB/s ETA 00:08[download]  40.4% of  289.86MiB at   31.88MiB/s ETA 00:05[download]  40.5% of  289.86MiB at   43.91MiB/s ETA 00:03[download]  40.5% of  289.86MiB at   62.36MiB/s ETA 00:02[download]  40.7% of  289.86MiB at   10.09MiB/s ETA 00:17[download]  41.1% of  289.86MiB at   18.51MiB/s ETA 00:09[download]  41.7% of  289.86MiB at   12.53MiB/s ETA 00:13[download]  43.1% of  289.86MiB at   11.51MiB/s ETA 00:14[download]  43.8% of  289.86MiB at    9.39MiB/s ETA 00:17[download]  43.8% of  289.86MiB at  300.73KiB/s ETA 09:16[download]  43.8% of  289.86MiB at  792.97KiB/s ETA 03:30[download]  43.8% of  289.86MiB at    1.70MiB/s ETA 01:36[download]  43.8% of  289.86MiB at    3.42MiB/s ETA 00:47[download]  43.8% of  289.86MiB at    6.66MiB/s ETA 00:24[download]  43.8% of  289.86MiB at   12.81MiB/s ETA 00:12[download]  43.8% of  289.86MiB at   17.04MiB/s ETA 00:09[download]  43.9% of  289.86MiB at   23.37MiB/s ETA 00:06[download]  44.0% of  289.86MiB at   34.84MiB/s ETA 00:04[download]  44.1% of  289.86MiB at   48.64MiB/s ETA 00:03[download]  44.5% of  289.86MiB at   12.41MiB/s ETA 00:12[download]  45.2% of  289.86MiB at    9.05MiB/s ETA 00:17[download]  46.6% of  289.86MiB at   10.25MiB/s ETA 00:15[download]  47.1% of  289.86MiB at    9.56MiB/s ETA 00:16[download]  47.1% of  289.86MiB at  516.03KiB/s ETA 05:05[download]  47.1% of  289.86MiB at    1.22MiB/s ETA 02:05[download]  47.1% of  289.86MiB at    2.52MiB/s ETA 01:00[download]  47.1% of  289.86MiB at    4.93MiB/s ETA 00:31[download]  47.1% of  289.86MiB at    9.40MiB/s ETA 00:16[download]  47.1% of  289.86MiB at   15.64MiB/s ETA 00:09[download]  47.1% of  289.86MiB at   22.09MiB/s ETA 00:06[download]  47.2% of  289.86MiB at   32.96MiB/s ETA 00:04[download]  47.3% of  289.86MiB at   46.14MiB/s ETA 00:03[download]  47.4% of  289.86MiB at   52.72MiB/s ETA 00:02[download]  47.8% of  289.86MiB at   15.61MiB/s ETA 00:09[download]  48.5% of  289.86MiB at    7.68MiB/s ETA 00:19[download]  49.9% of  289.86MiB at    8.09MiB/s ETA 00:17[download]  50.4% of  289.86MiB at    8.96MiB/s ETA 00:16[download]  50.4% of  289.86MiB at  467.96KiB/s ETA 05:15[download]  50.4% of  289.86MiB at    1.16MiB/s ETA 02:04[download]  50.4% of  289.86MiB at    2.45MiB/s ETA 00:58[download]  50.4% of  289.86MiB at    4.97MiB/s ETA 00:28[download]  50.4% of  289.86MiB at    9.68MiB/s ETA 00:14[download]  50.5% of  289.86MiB at   18.45MiB/s ETA 00:07[download]  50.5% of  289.86MiB at   21.17MiB/s ETA 00:06[download]  50.5% of  289.86MiB at   26.76MiB/s ETA 00:05[download]  50.6% of  289.86MiB at   41.16MiB/s ETA 00:03[download]  50.8% of  289.86MiB at   55.05MiB/s ETA 00:02[download]  51.1% of  289.86MiB at    8.19MiB/s ETA 00:17[download]  51.8% of  289.86MiB at   10.38MiB/s ETA 00:13[download]  53.2% of  289.86MiB at    7.14MiB/s ETA 00:19[download]  53.8% of  289.86MiB at    8.68MiB/s ETA 00:15[download]  53.8% of  289.86MiB at  Unknown B/s ETA Unknown[download]  53.8% of  289.86MiB at  Unknown B/s ETA Unknown[download]  53.8% of  289.86MiB at    6.56MiB/s ETA 00:20  [download]  53.8% of  289.86MiB at   11.77MiB/s ETA 00:11[download]  53.8% of  289.86MiB at   21.36MiB/s ETA 00:06[download]  53.9% of  289.86MiB at   19.57MiB/s ETA 00:06[download]  53.9% of  289.86MiB at   26.35MiB/s ETA 00:05[download]  53.9% of  289.86MiB at   37.74MiB/s ETA 00:03[download]  54.0% of  289.86MiB at   45.90MiB/s ETA 00:02[download]  54.2% of  289.86MiB at   63.88MiB/s ETA 00:02[download]  54.5% of  289.86MiB at    6.34MiB/s ETA 00:20[download]  55.2% of  289.86MiB at    8.45MiB/s ETA 00:15[download]  56.6% of  289.86MiB at    8.26MiB/s ETA 00:15[download]  57.1% of  289.86MiB at    9.68MiB/s ETA 00:12[download]  57.1% of  289.86MiB at  Unknown B/s ETA Unknown[download]  57.1% of  289.86MiB at    2.26MiB/s ETA 00:55  [download]  57.1% of  289.86MiB at    4.62MiB/s ETA 00:26[download]  57.1% of  289.86MiB at    8.83MiB/s ETA 00:14[download]  57.1% of  289.86MiB at   15.06MiB/s ETA 00:08[download]  57.1% of  289.86MiB at   25.54MiB/s ETA 00:04[download]  57.2% of  289.86MiB at   42.01MiB/s ETA 00:02[download]  57.2% of  289.86MiB at   42.57MiB/s ETA 00:02[download]  57.3% of  289.86MiB at    8.30MiB/s ETA 00:14[download]  57.5% of  289.86MiB at   15.46MiB/s ETA 00:07[download]  57.8% of  289.86MiB at   26.70MiB/s ETA 00:04[download]  58.5% of  289.86MiB at   10.62MiB/s ETA 00:11[download]  59.9% of  289.86MiB at    9.16MiB/s ETA 00:12[download]  60.4% of  289.86MiB at    8.72MiB/s ETA 00:13[download]  60.4% of  289.86MiB at  686.02KiB/s ETA 02:52[download]  60.4% of  289.86MiB at    1.44MiB/s ETA 01:19[download]  60.4% of  289.86MiB at    2.85MiB/s ETA 00:40[download]  60.4% of  289.86MiB at    5.48MiB/s ETA 00:20[download]  60.4% of  289.86MiB at   10.27MiB/s ETA 00:11[download]  60.4% of  289.86MiB at   18.48MiB/s ETA 00:06[download]  60.5% of  289.86MiB at   26.38MiB/s ETA 00:04[download]  60.5% of  289.86MiB at   38.89MiB/s ETA 00:02[download]  60.6% of  289.86MiB at   56.91MiB/s ETA 00:02[download]  60.8% of  289.86MiB at    6.68MiB/s ETA 00:17[download]  61.1% of  289.86MiB at   12.62MiB/s ETA 00:08[download]  61.8% of  289.86MiB at    7.09MiB/s ETA 00:15[download]  63.2% of  289.86MiB at    8.37MiB/s ETA 00:12[download]  63.8% of  289.86MiB at    8.59MiB/s ETA 00:12[download]  63.8% of  289.86MiB at  Unknown B/s ETA Unknown[download]  63.8% of  289.86MiB at    2.85MiB/s ETA 00:36  [download]  63.8% of  289.86MiB at    5.35MiB/s ETA 00:19[download]  63.8% of  289.86MiB at    9.85MiB/s ETA 00:10[download]  63.8% of  289.86MiB at   17.75MiB/s ETA 00:05[download]  63.9% of  289.86MiB at   31.57MiB/s ETA 00:03[download]  63.9% of  289.86MiB at   34.53MiB/s ETA 00:03[download]  63.9% of  289.86MiB at   55.30MiB/s ETA 00:01[download]  64.0% of  289.86MiB at   68.42MiB/s ETA 00:01[download]  64.2% of  289.86MiB at    4.89MiB/s ETA 00:21[download]  64.5% of  289.86MiB at    9.31MiB/s ETA 00:11[download]  65.2% of  289.86MiB at    8.86MiB/s ETA 00:11[download]  66.6% of  289.86MiB at    8.62MiB/s ETA 00:11[download]  67.3% of  289.86MiB at    9.75MiB/s ETA 00:09[download]  67.3% of  289.86MiB at  974.29KiB/s ETA 01:40[download]  67.3% of  289.86MiB at    2.09MiB/s ETA 00:45[download]  67.3% of  289.86MiB at    4.25MiB/s ETA 00:22[download]  67.3% of  289.86MiB at    8.34MiB/s ETA 00:11[download]  67.3% of  289.86MiB at   15.80MiB/s ETA 00:06[download]  67.3% of  289.86MiB at   18.71MiB/s ETA 00:05[download]  67.3% of  289.86MiB at   22.84MiB/s ETA 00:04[download]  67.4% of  289.86MiB at   31.96MiB/s ETA 00:02[download]  67.4% of  289.86MiB at   50.36MiB/s ETA 00:01[download]  67.6% of  289.86MiB at    7.59MiB/s ETA 00:12[download]  68.0% of  289.86MiB at   14.27MiB/s ETA 00:06[download]  68.7% of  289.86MiB at    5.98MiB/s ETA 00:15[download]  70.0% of  289.86MiB at    8.51MiB/s ETA 00:10[download]  70.7% of  289.86MiB at    8.75MiB/s ETA 00:09[download]  70.7% of  289.86MiB at  576.06KiB/s ETA 02:33[download]  70.7% of  289.86MiB at    1.37MiB/s ETA 01:01[download]  70.7% of  289.86MiB at    2.95MiB/s ETA 00:28[download]  70.7% of  289.86MiB at    5.85MiB/s ETA 00:14[download]  70.7% of  289.86MiB at   11.03MiB/s ETA 00:07[download]  70.7% of  289.86MiB at   17.76MiB/s ETA 00:04[download]  70.7% of  289.86MiB at   22.07MiB/s ETA 00:03[download]  70.8% of  289.86MiB at   35.89MiB/s ETA 00:02[download]  70.8% of  289.86MiB at   46.09MiB/s ETA 00:01[download]  71.0% of  289.86MiB at   58.48MiB/s ETA 00:01[download]  71.4% of  289.86MiB at   10.76MiB/s ETA 00:07[download]  72.1% of  289.86MiB at   12.03MiB/s ETA 00:06[download]  73.4% of  289.86MiB at    9.17MiB/s ETA 00:08[download]  74.1% of  289.86MiB at    7.37MiB/s ETA 00:10[download]  74.1% of  289.86MiB at  Unknown B/s ETA Unknown[download]  74.1% of  289.86MiB at  Unknown B/s ETA Unknown[download]  74.1% of  289.86MiB at  Unknown B/s ETA Unknown[download]  74.1% of  289.86MiB at  Unknown B/s ETA Unknown[download]  74.1% of  289.86MiB at   18.01MiB/s ETA 00:04  [download]  74.1% of  289.86MiB at   15.49MiB/s ETA 00:04[download]  74.1% of  289.86MiB at   25.62MiB/s ETA 00:02[download]  74.2% of  289.86MiB at   29.65MiB/s ETA 00:02[download]  74.3% of  289.86MiB at   35.52MiB/s ETA 00:02[download]  74.4% of  289.86MiB at   49.13MiB/s ETA 00:01[download]  74.8% of  289.86MiB at    8.44MiB/s ETA 00:08[download]  75.5% of  289.86MiB at    9.30MiB/s ETA 00:07[download]  76.8% of  289.86MiB at   11.63MiB/s ETA 00:05[download]  77.5% of  289.86MiB at    9.79MiB/s ETA 00:06[download]  77.5% of  289.86MiB at  288.59KiB/s ETA 03:52[download]  77.5% of  289.86MiB at  761.91KiB/s ETA 01:27[download]  77.5% of  289.86MiB at    1.63MiB/s ETA 00:40[download]  77.5% of  289.86MiB at    3.33MiB/s ETA 00:19[download]  77.5% of  289.86MiB at    6.43MiB/s ETA 00:10[download]  77.5% of  289.86MiB at   12.29MiB/s ETA 00:05[download]  77.5% of  289.86MiB at   17.26MiB/s ETA 00:03[download]  77.6% of  289.86MiB at   28.45MiB/s ETA 00:02[download]  77.7% of  289.86MiB at   39.98MiB/s ETA 00:01[download]  77.8% of  289.86MiB at   47.18MiB/s ETA 00:01[download]  78.2% of  289.86MiB at    4.55MiB/s ETA 00:13[download]  78.9% of  289.86MiB at    5.93MiB/s ETA 00:10[download]  80.3% of  289.86MiB at    6.33MiB/s ETA 00:09[download]  80.8% of  289.86MiB at    6.18MiB/s ETA 00:09[download]  80.8% of  289.86MiB at  355.72KiB/s ETA 02:40[download]  80.8% of  289.86MiB at  943.03KiB/s ETA 01:00[download]  80.8% of  289.86MiB at    2.02MiB/s ETA 00:27[download]  80.8% of  289.86MiB at    4.11MiB/s ETA 00:13[download]  80.8% of  289.86MiB at    7.96MiB/s ETA 00:06[download]  80.8% of  289.86MiB at   13.10MiB/s ETA 00:04[download]  80.8% of  289.86MiB at   18.42MiB/s ETA 00:03[download]  80.9% of  289.86MiB at   20.77MiB/s ETA 00:02[download]  81.0% of  289.86MiB at   32.97MiB/s ETA 00:01[download]  81.1% of  289.86MiB at   44.09MiB/s ETA 00:01[download]  81.5% of  289.86MiB at    8.53MiB/s ETA 00:06[download]  82.2% of  289.86MiB at   10.70MiB/s ETA 00:04[download]  83.6% of  289.86MiB at   10.27MiB/s ETA 00:04[download]  84.1% of  289.86MiB at   12.04MiB/s ETA 00:03[download]  84.1% of  289.86MiB at  852.85KiB/s ETA 00:55[download]  84.1% of  289.86MiB at    1.86MiB/s ETA 00:24[download]  84.1% of  289.86MiB at    3.86MiB/s ETA 00:11[download]  84.1% of  289.86MiB at    7.63MiB/s ETA 00:06[download]  84.1% of  289.86MiB at   13.20MiB/s ETA 00:03[download]  84.1% of  289.86MiB at   22.85MiB/s ETA 00:02[download]  84.1% of  289.86MiB at   35.14MiB/s ETA 00:01[download]  84.2% of  289.86MiB at   41.24MiB/s ETA 00:01[download]  84.3% of  289.86MiB at    1.96MiB/s ETA 00:23[download]  84.4% of  289.86MiB at    3.84MiB/s ETA 00:11[download]  84.8% of  289.86MiB at    7.37MiB/s ETA 00:05[download]  85.5% of  289.86MiB at   10.13MiB/s ETA 00:04[download]  86.8% of  289.86MiB at    8.73MiB/s ETA 00:04[download]  87.4% of  289.86MiB at    7.32MiB/s ETA 00:04[download]  87.4% of  289.86MiB at  516.86KiB/s ETA 01:12[download]  87.4% of  289.86MiB at    1.23MiB/s ETA 00:29[download]  87.4% of  289.86MiB at    2.65MiB/s ETA 00:13[download]  87.4% of  289.86MiB at    5.35MiB/s ETA 00:06[download]  87.4% of  289.86MiB at    9.90MiB/s ETA 00:03[download]  87.4% of  289.86MiB at   17.01MiB/s ETA 00:02[download]  87.4% of  289.86MiB at   18.49MiB/s ETA 00:01[download]  87.5% of  289.86MiB at   25.82MiB/s ETA 00:01[download]  87.6% of  289.86MiB at   40.73MiB/s ETA 00:00[download]  87.7% of  289.86MiB at   13.87MiB/s ETA 00:02[download]  88.1% of  289.86MiB at   24.33MiB/s ETA 00:01[download]  88.8% of  289.86MiB at   11.61MiB/s ETA 00:02[download]  90.2% of  289.86MiB at   13.44MiB/s ETA 00:02[download]  90.8% of  289.86MiB at   10.60MiB/s ETA 00:02[download]  90.8% of  289.86MiB at  245.07KiB/s ETA 01:51[download]  90.8% of  289.86MiB at  668.41KiB/s ETA 00:40[download]  90.8% of  289.86MiB at    1.46MiB/s ETA 00:18[download]  90.8% of  289.86MiB at    3.01MiB/s ETA 00:08[download]  90.8% of  289.86MiB at    5.89MiB/s ETA 00:04[download]  90.8% of  289.86MiB at   10.23MiB/s ETA 00:02[download]  90.8% of  289.86MiB at   13.47MiB/s ETA 00:01[download]  90.9% of  289.86MiB at   18.53MiB/s ETA 00:01[download]  91.0% of  289.86MiB at   28.03MiB/s ETA 00:00[download]  91.1% of  289.86MiB at    7.40MiB/s ETA 00:03[download]  91.5% of  289.86MiB at   12.97MiB/s ETA 00:01[download]  92.2% of  289.86MiB at   11.03MiB/s ETA 00:02[download]  93.6% of  289.86MiB at   12.41MiB/s ETA 00:01[download]  94.2% of  289.86MiB at   10.60MiB/s ETA 00:01[download]  94.2% of  289.86MiB at  Unknown B/s ETA Unknown[download]  94.2% of  289.86MiB at  Unknown B/s ETA Unknown[download]  94.2% of  289.86MiB at  Unknown B/s ETA Unknown[download]  94.2% of  289.86MiB at   12.36MiB/s ETA 00:01  [download]  94.2% of  289.86MiB at   16.38MiB/s ETA 00:01[download]  94.2% of  289.86MiB at   13.37MiB/s ETA 00:01[download]  94.3% of  289.86MiB at   17.14MiB/s ETA 00:00[download]  94.3% of  289.86MiB at   15.66MiB/s ETA 00:01[download]  94.4% of  289.86MiB at   23.64MiB/s ETA 00:00[download]  94.6% of  289.86MiB at    6.40MiB/s ETA 00:02[download]  94.9% of  289.86MiB at   11.62MiB/s ETA 00:01[download]  95.6% of  289.86MiB at   13.65MiB/s ETA 00:00[download]  97.0% of  289.86MiB at   11.48MiB/s ETA 00:00[download]  97.7% of  289.86MiB at   11.44MiB/s ETA 00:00[download]  97.7% of  289.86MiB at  462.49KiB/s ETA 00:15[download]  97.7% of  289.86MiB at    1.10MiB/s ETA 00:06[download]  97.7% of  289.86MiB at    2.38MiB/s ETA 00:02[download]  97.7% of  289.86MiB at    4.76MiB/s ETA 00:01[download]  97.7% of  289.86MiB at    8.93MiB/s ETA 00:00[download]  97.7% of  289.86MiB at   16.35MiB/s ETA 00:00[download]  97.7% of  289.86MiB at   28.43MiB/s ETA 00:00[download]  97.7% of  289.86MiB at   37.39MiB/s ETA 00:00[download]  97.8% of  289.86MiB at   52.01MiB/s ETA 00:00[download]  98.0% of  289.86MiB at   21.07MiB/s ETA 00:00[download]  98.3% of  289.86MiB at   35.10MiB/s ETA 00:00[download]  99.0% of  289.86MiB at   14.96MiB/s ETA 00:00[download] 100.0% of  289.86MiB at   14.95MiB/s ETA 00:00[download] 100% of  289.86MiB in 00:00:38 at 7.58MiB/s   
+[ExtractAudio] Destination: tools/audio/kumuyi/Youtube_2eVxBUBhN5E_The_Speech_of_Saints_in_Christ_without_Swearing_Workers_Training_Pastor_W.F_Kumu.mp3
+Deleting original file tools/audio/kumuyi/Youtube_2eVxBUBhN5E_The_Speech_of_Saints_in_Christ_without_Swearing_Workers_Training_Pastor_W.F_Kumu.mp4 (pass -k to keep)
+/root/wwmps-pipeline/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: Swahili
+[00:00.000 --> 00:02.140]  Y'ady, co—
+[00:08.280 --> 00:17.860]  surka sabana,
+[00:19.060 --> 00:20.620]  d claimр,
+[00:20.620 --> 00:21.540] умiri,
+[00:21.540 --> 00:24.900]  eyelahul,
+[00:24.900 --> 00:26.940]  parcana,
+[00:26.940 --> 00:28.580]  sutatsono ramenoko,
+[00:28.580 --> 00:31.220]  In Jesus' name.
+[00:31.220 --> 00:34.500]  Father, we thank you for this hour.
+[00:34.500 --> 00:37.300]  Thank you for your word and thank you
+[00:37.300 --> 00:40.380]  because we love you.
+[00:40.380 --> 00:43.620]  And in our love for you, we can't re-out
+[00:43.620 --> 00:47.780]  the teaching of your word as you call us to do that
+[00:47.780 --> 00:50.420]  in Jesus' name.
+[00:50.420 --> 00:54.340]  Make our lives different.
+[00:54.340 --> 00:56.740]  Make each discharge.
+[00:56.740 --> 01:03.340]  Make each deeper in the things of the Lord in Jesus' name.
+[01:03.340 --> 01:05.420]  Thank you, Lord, for the answer.
+[01:05.420 --> 01:10.700]  In Jesus' name, we pray.
+[01:10.700 --> 01:13.900]  A better Amen.
+[01:13.900 --> 01:17.820]  In my future, after five, I'm reading from the start,
+[01:17.820 --> 01:24.060]  23, again, you have heard that it had been said
+[01:24.060 --> 01:28.060]  by them of old time.
+[01:28.060 --> 01:32.620]  Thou shalt not for swear thyself,
+[01:32.620 --> 01:39.780]  but shall perform unto the Lord thine oats.
+[01:39.780 --> 01:46.340]  But 34, in 34, but I say unto you,
+[01:46.340 --> 01:48.900]  swear not at all.
+[01:48.900 --> 01:54.580]  Neither by heaven, for it is God's throne.
+[01:54.580 --> 02:00.140]  But 35, in 35, known by the earth,
+[02:00.140 --> 02:03.140]  for it is his footstool.
+[02:03.140 --> 02:09.780]  Neither by Jerusalem, for it is the city of the great king.
+[02:09.780 --> 02:16.980]  But 36, neither shall thou swear by thy head,
+[02:16.980 --> 02:25.220]  because thou canst not make one air white or black,
+[02:25.220 --> 02:32.580]  that is seven, but let your communication,
+[02:32.580 --> 02:36.500]  your conversation, your discussion,
+[02:36.500 --> 02:42.580]  your ought to be, ye, ye, nay, nay,
+[02:42.580 --> 02:51.420]  for whatsoever is more than these comments of evil.
+[02:51.420 --> 02:52.780]  Have you noticed that?
+[02:52.780 --> 02:59.260]  First word in verse 33, again, again, you have heard.
+[02:59.260 --> 03:00.500]  Now you understand?
+[03:00.500 --> 03:07.780]  Here was not the beginning of the summon on the mount.
+[03:07.780 --> 03:12.420]  And here is not the beginning of the Christian life.
+[03:12.420 --> 03:17.180]  Look at that verse 33, again, you have heard.
+[03:17.180 --> 03:19.220]  What's he now?
+[03:19.220 --> 03:21.460]  You make up your mind.
+[03:21.460 --> 03:24.380]  I will not swear.
+[03:24.380 --> 03:28.700]  Neither by heaven, nor by earth.
+[03:28.700 --> 03:31.260]  What does that mean?
+[03:31.260 --> 03:37.180]  What it means is, if you have been seen by swearing,
+[03:37.180 --> 03:42.020]  now you see, I will not swear anymore.
+[03:42.020 --> 03:45.020]  And I will not see anymore.
+[03:45.020 --> 03:51.020]  Does that make you a believer a Christian?
+[03:51.020 --> 03:54.300]  The answer is no.
+[03:54.300 --> 03:59.380]  Stopping to sin now is good.
+[03:59.380 --> 04:02.900]  That means you are not adding to your sin.
+[04:02.900 --> 04:07.380]  But about all the sins you committed in the past,
+[04:07.380 --> 04:14.860]  that still has to be dealt with before you become a believer.
+[04:14.860 --> 04:21.220]  If you take the commandments of Christ one by one in isolation,
+[04:21.220 --> 04:24.820]  and you see, I'm going to be that from now on.
+[04:24.820 --> 04:27.020]  I'm going to be that from now on.
+[04:27.020 --> 04:29.660]  I'm going to ship up from now on.
+[04:29.660 --> 04:30.340]  That's good.
+[04:30.340 --> 04:31.180]  That's good.
+[04:31.180 --> 04:34.260]  It means you are not adding to your sin.
+[04:34.260 --> 04:38.740]  But the sins you committed in the past,
+[04:38.740 --> 04:41.860]  until the time you are making up your mind,
+[04:41.860 --> 04:44.740]  I will not swear anymore.
+[04:44.740 --> 04:47.780]  You have to account for that.
+[04:47.780 --> 04:50.980]  And Christ died on the cross of Calvary.
+[04:50.980 --> 04:54.420]  So that all the sins you have committed,
+[04:54.420 --> 04:59.780]  from the time you were born on to this point,
+[04:59.780 --> 05:03.500]  all the sins are confessed, all the sins are forsaken.
+[05:03.500 --> 05:06.740]  And then you believe on the Lord Jesus Christ.
+[05:06.740 --> 05:11.900]  And you're forgiven, you're born again, you are saved.
+[05:11.900 --> 05:16.900]  Now after being saved as an evidence that now I'm saved,
+[05:16.900 --> 05:19.580]  I am committed to Christ.
+[05:19.580 --> 05:24.380]  I am committed to the message of Christ, my Messiah,
+[05:24.380 --> 05:31.380]  my Savior, I now live in obedience to His Word.
+[05:31.380 --> 05:36.380]  Where we begin His material five-string,
+[05:36.380 --> 05:41.860]  which says, Blessed are the poor in spirit.
+[05:41.860 --> 05:48.860]  Are the poor in spirit for this, the kingdom of heaven.
+[05:48.860 --> 05:52.860]  You're super and you realize that I cannot pay for my sin.
+[05:52.860 --> 05:55.220]  I cannot pay for my salvation.
+[05:55.220 --> 05:57.300]  I cannot pay for redemption.
+[05:57.300 --> 06:00.660]  And because of that, Your country, the Lord,
+[06:00.660 --> 06:06.180]  your poor in spirit, your humble and your humble.
+[06:06.180 --> 06:11.820]  And you realize I must have the Savior to be my Savior.
+[06:11.820 --> 06:15.220]  And Blessed are the dead that mourn.
+[06:15.220 --> 06:18.380]  For this shall be comforted.
+[06:18.380 --> 06:22.820]  Your country for the Lord, you see yourself dead.
+[06:22.820 --> 06:28.140]  You see yourself dead in trespasses and sins.
+[06:28.140 --> 06:31.420]  And like we mourn for the dead,
+[06:31.420 --> 06:37.860]  you mourn for yourself because you are dead in sins and trespasses.
+[06:37.860 --> 06:41.340]  And you then begin to work, could I be as bad?
+[06:41.340 --> 06:43.260]  How could I be as debty?
+[06:43.260 --> 06:46.260]  How could I be as corrupt?
+[06:46.260 --> 06:48.580]  And you mourn for that.
+[06:48.580 --> 06:52.020]  And if forgiveness of God comes to you,
+[06:52.020 --> 06:55.500]  that is where we begin.
+[06:55.500 --> 06:59.340]  We don't just jump into the middle of the, of the salmon.
+[06:59.340 --> 07:02.420]  And so here we're not so aware.
+[07:02.420 --> 07:06.980]  Don't swear but you must begin at the beginning.
+[07:06.980 --> 07:09.540]  And Blessed are the meek.
+[07:09.540 --> 07:12.580]  For they shall inherit the earth.
+[07:12.580 --> 07:17.180]  You realize that the hand of the Lord has touched you.
+[07:17.180 --> 07:18.380]  You are now me.
+[07:18.380 --> 07:20.660]  You are not argumentative.
+[07:20.660 --> 07:22.100]  You know, I know nothing.
+[07:22.100 --> 07:25.460]  What do I know about the kingdom of God?
+[07:25.460 --> 07:29.700]  Your meek, because you know your ignorance.
+[07:29.700 --> 07:31.420]  Blessed are the meek.
+[07:31.420 --> 07:34.020]  Your meek, your teachable.
+[07:34.020 --> 07:37.780]  Because now as you come to the Lord,
+[07:37.780 --> 07:40.620]  you realize our ignorance.
+[07:40.620 --> 07:42.620]  And learn it, your word.
+[07:42.620 --> 07:46.300]  Maybe you are religious, but now understand.
+[07:46.300 --> 07:49.540]  I know nothing about salvation.
+[07:49.540 --> 07:53.740]  And so here the gospel, fresh and new.
+[07:53.740 --> 07:58.820]  Your heart is humble before the Lord meek, before the Lord.
+[07:58.820 --> 08:03.820]  And then it gives you that title of being a believer.
+[08:03.820 --> 08:07.180]  You are now a child of God.
+[08:07.180 --> 08:10.980]  And because you have been so starved in the past.
+[08:10.980 --> 08:15.780]  You have been so starved, you teach have the bread of life.
+[08:15.780 --> 08:18.580]  Now when you come to the Lord,
+[08:18.580 --> 08:24.180]  your hungry and thirsty after righteousness.
+[08:24.180 --> 08:28.620]  And because your hunger and thirst after righteousness,
+[08:28.620 --> 08:33.500]  it says, they shall be filled.
+[08:33.500 --> 08:36.700]  Your fields were that righteousness.
+[08:36.700 --> 08:41.060]  Because in your kind of pursuit in the past,
+[08:41.060 --> 08:43.940]  was for the sun and sea mage.
+[08:43.940 --> 08:46.180]  And the things of this world.
+[08:46.180 --> 08:49.940]  But now that salvation has come,
+[08:49.940 --> 08:53.940]  and you realize what glorious gospel you have,
+[08:53.940 --> 08:57.500]  your thirsty for righteousness.
+[08:57.500 --> 08:58.780]  And it feels you.
+[08:58.780 --> 09:01.820]  It feels you with right choices.
+[09:01.820 --> 09:05.980]  And now you also become in the seven.
+[09:05.980 --> 09:11.660]  It tells us also become like a merciful person.
+[09:11.660 --> 09:14.940]  Maybe you have been an aggressive person before.
+[09:14.940 --> 09:18.420]  Bulldozed your way through every time.
+[09:18.420 --> 09:23.540]  But how can God be so merciful to me?
+[09:23.540 --> 09:26.380]  When I compare my life, I was going to church.
+[09:26.380 --> 09:28.620]  I was saying the Psalms, I was doing days.
+[09:28.620 --> 09:31.860]  And that was even officiating me here and there.
+[09:31.860 --> 09:37.820]  But God has been so kind, loving and merciful.
+[09:37.820 --> 09:44.140]  If forgive me, then you just want to be merciful.
+[09:44.140 --> 09:47.980]  You're not a person that says, you know, I believe,
+[09:47.980 --> 09:51.460]  you're still as aggressive as before.
+[09:51.460 --> 09:56.060]  You understand that the Christian is liking to the sheep
+[09:56.060 --> 09:57.740]  or to the lamb.
+[09:57.740 --> 10:02.020]  It says, feed my lamb's feet, my sheep.
+[10:02.020 --> 10:06.020]  You are like lamb, like sheep.
+[10:06.020 --> 10:10.220]  You're not like an aggressive lion bear, whatever,
+[10:10.220 --> 10:13.020]  that will trample down all the people.
+[10:13.020 --> 10:16.100]  Because it's been merciful to you.
+[10:16.100 --> 10:19.380]  Now you are merciful.
+[10:19.380 --> 10:23.620]  The point is, we don't jump into the middle.
+[10:23.620 --> 10:26.420]  Again, I've seen to you, you have heard.
+[10:26.420 --> 10:28.180]  That should not swear.
+[10:28.180 --> 10:31.900]  And of course, what you're saying, but now I say unto you,
+[10:31.900 --> 10:33.620]  swear not at all.
+[10:33.620 --> 10:36.460]  If you just say, I'm not sworn in anymore.
+[10:36.460 --> 10:38.460]  My word is my word.
+[10:38.460 --> 10:40.260]  Yeah, yeah, yeah, yeah.
+[10:40.260 --> 10:41.900]  I go to do that with that.
+[10:41.900 --> 10:43.820]  I don't say swear by Bible.
+[10:43.820 --> 10:44.580]  That's good.
+[10:44.580 --> 10:45.260]  That's right.
+[10:45.260 --> 10:46.940]  That's what Jesus thought.
+[10:46.940 --> 10:50.740]  But he taught that to believe us.
+[10:50.740 --> 10:53.540]  If you're not believe, you are a sinner.
+[10:53.540 --> 10:56.780]  You are saying, drink him, but yeah, yeah, yeah, yeah.
+[10:56.780 --> 11:00.300]  You're saying, smoke him, but yeah, yeah, yeah, yeah, yeah.
+[11:00.300 --> 11:02.220]  You're sick, cruelty, or why?
+[11:02.220 --> 11:04.740]  But yeah, yeah, yeah, yeah, yeah.
+[11:04.740 --> 11:07.300]  And you're still in preteen, and you know,
+[11:07.300 --> 11:10.420]  you're somebody in it, yeah, yeah, yeah, yeah, yeah.
+[11:10.420 --> 11:14.100]  That's not true.
+[11:14.100 --> 11:17.860]  That's where Christ said, you must begin at the beginning.
+[11:17.860 --> 11:22.620]  He tells us, bless it at the peel in heart.
+[11:22.620 --> 11:27.700]  You see, the yeah, yeah, and then it's built on the life
+[11:27.700 --> 11:32.460]  of purity of heart, blessed at the pure in heart
+[11:32.460 --> 11:36.220]  for this shall see God.
+[11:36.220 --> 11:39.100]  Already, you have the Christian foundation
+[11:39.100 --> 11:44.100]  laid in your life, and as a result of laying that Christian
+[11:44.100 --> 11:51.300]  foundation, your gentle, your mouth, your meek,
+[11:51.300 --> 11:55.460]  you're not offensive, you're living in life of obedience
+[11:55.460 --> 11:58.340]  so they're not because they believe already.
+[11:58.340 --> 12:01.700]  Now, it comes to your speech.
+[12:01.700 --> 12:06.380]  It comes to the words you say with your mouth.
+[12:06.380 --> 12:10.260]  Tonight, we're looking at the speech of saints.
+[12:10.260 --> 12:13.020]  Not the speech of saints.
+[12:13.020 --> 12:15.220]  It's already won again.
+[12:15.220 --> 12:16.620]  They're already saved.
+[12:16.620 --> 12:20.020]  And the new life has already begun in them.
+[12:20.020 --> 12:25.100]  Now, we're looking at the speech of saints in Christ
+[12:25.100 --> 12:27.540]  without swearing.
+[12:27.540 --> 12:29.940]  We're looking at three things here.
+[12:29.940 --> 12:36.940]  Number one, we're looking at swear not by heaven or the earth.
+[12:36.940 --> 12:44.740]  Number two, we're looking at sell not honesty for the asleep.
+[12:44.740 --> 12:48.500]  Number three, we're looking at speech
+[12:48.500 --> 12:52.540]  without hypocrisy or evil.
+[12:52.540 --> 13:00.540]  Number one, number one, swear not by heaven or the earth.
+[13:00.540 --> 13:03.260]  We're looking at three things over here.
+[13:03.260 --> 13:09.300]  Number one, we're seeing the perpetual command
+[13:09.300 --> 13:12.540]  swear not at all.
+[13:12.580 --> 13:17.860]  Number two, the pronounced condemnation
+[13:17.860 --> 13:22.500]  for swearing by anything.
+[13:22.500 --> 13:28.900]  Number three, we look at the punishable cowardice
+[13:28.900 --> 13:33.060]  of swear us before anyone.
+[13:33.060 --> 13:39.060]  Number one, number one is the perpetual command.
+[13:39.060 --> 13:42.500]  That is a command that is perpetual.
+[13:42.500 --> 13:49.420]  It command that holds true, holds firm that time
+[13:49.420 --> 13:54.180]  until this time, until the Lord will come again.
+[13:54.180 --> 13:56.380]  Per picture, it's not that way.
+[13:56.380 --> 13:59.180]  It was all right at that time.
+[13:59.180 --> 14:01.980]  You remember what you said to all the Sunday disciples,
+[14:01.980 --> 14:06.220]  go and teach all nation whatsoever.
+[14:06.220 --> 14:07.860]  I have commanded you.
+[14:07.860 --> 14:12.060]  And this is one of the whatsoever he has commanded.
+[14:12.060 --> 14:16.900]  And we keep on teaching that not to let teaching we live
+[14:16.900 --> 14:18.540]  by what we teach.
+[14:18.540 --> 14:24.540]  We're not like, you know, the secular religious people
+[14:24.540 --> 14:30.100]  do as I say, but do not do as I do.
+[14:30.100 --> 14:32.100]  The souls are not born again.
+[14:32.100 --> 14:35.140]  The souls are not kingdom members.
+[14:35.140 --> 14:39.260]  They are not kingdom ministers, but we look at this
+[14:39.260 --> 14:43.180]  for perpetual commands were not at all.
+[14:43.180 --> 14:48.380]  It tells us in Matthew chapter 5, verse 34,
+[14:48.380 --> 14:51.460]  these are the words of the Lord,
+[14:51.460 --> 14:54.220]  a while call him Lord Lord.
+[14:54.220 --> 14:58.420]  If you will not do as he said,
+[14:58.420 --> 15:02.860]  but I say unto you,
+[15:02.860 --> 15:07.860]  and you understand, is talking about now is soon authority.
+[15:07.860 --> 15:11.940]  It's authority above the authority of Moses,
+[15:11.940 --> 15:16.060]  above the prophets, above the kings, above anyone.
+[15:16.060 --> 15:21.260]  If you'll come and talk to me about his final authority
+[15:21.260 --> 15:24.620]  as king of kings and the Lord of Lord says,
+[15:24.620 --> 15:27.860]  you've heard this, you've heard this, you've heard that word.
+[15:27.860 --> 15:34.340]  I say unto you, swear not at all.
+[15:34.340 --> 15:38.340]  By heaven, by the earth, by Jerusalem,
+[15:38.340 --> 15:42.340]  by your head, swear not at all.
+[15:42.340 --> 15:44.340]  We need to understand.
+[15:44.340 --> 15:48.340]  If a commandment is to beach,
+[15:48.340 --> 15:50.340]  that's righteousness.
+[15:50.340 --> 15:54.340]  If a commandment is disobeyed,
+[15:54.340 --> 15:57.340]  that is sin.
+[15:57.340 --> 15:59.340]  There's some believers,
+[15:59.340 --> 16:04.340]  the only scene they know about,
+[16:04.340 --> 16:08.340]  the scene of adultery or fornication.
+[16:08.340 --> 16:11.340]  And they say, praise the Lord,
+[16:11.340 --> 16:13.340]  I'm not singing.
+[16:13.340 --> 16:17.340]  You would be in the commandments of the Lord,
+[16:17.340 --> 16:21.340]  any disregard, any disobedience
+[16:21.340 --> 16:26.340]  for the commandments of the Lord is sin.
+[16:26.340 --> 16:28.340]  And if you live your life,
+[16:28.340 --> 16:30.340]  disregarding all the commandments of God,
+[16:30.340 --> 16:33.340]  but no adultery, no fornication,
+[16:33.340 --> 16:36.340]  no smoking, no drinking, butch.
+[16:36.340 --> 16:39.340]  All the other commandments of the Lord,
+[16:39.340 --> 16:42.340]  you disregard, you disobedience.
+[16:42.340 --> 16:46.340]  You are a sinner, not a sage.
+[16:46.340 --> 16:52.340]  A sage is the one that will be so loving to the master.
+[16:52.340 --> 16:55.340]  And it's so conscious of the master's presence,
+[16:55.340 --> 16:57.340]  in any scene it does,
+[16:57.340 --> 16:59.340]  it does not contradict,
+[16:59.340 --> 17:01.340]  it does not disobey disregard,
+[17:01.340 --> 17:03.340]  the commandment of the Lord here
+[17:03.340 --> 17:07.340]  is the command swear not at all.
+[17:07.340 --> 17:10.340]  In James chapter 5,
+[17:10.340 --> 17:12.340]  reading from verse 12,
+[17:12.340 --> 17:14.340]  James chapter 5,
+[17:14.340 --> 17:16.340]  reading from verse 12,
+[17:16.340 --> 17:21.340]  it says both above all things.
+[17:21.340 --> 17:23.340]  My brethren, again,
+[17:23.340 --> 17:25.340]  this is talking to believers,
+[17:25.340 --> 17:27.340]  and unbelievers,
+[17:27.340 --> 17:29.340]  I almost don't believe I know.
+[17:29.340 --> 17:32.340]  If an unbeliever says I will not swear,
+[17:32.340 --> 17:34.340]  is she going to tell lies anyway?
+[17:34.340 --> 17:36.340]  Is she going to deceive anyone?
+[17:36.340 --> 17:38.340]  Is she going to defraud anyway?
+[17:38.340 --> 17:40.340]  And so there is no point,
+[17:40.340 --> 17:43.340]  and there is no quality in the unbeliever
+[17:43.340 --> 17:48.340]  in the scene of what not being born again.
+[17:48.340 --> 17:51.340]  If it says I will not swear,
+[17:51.340 --> 17:53.340]  I will just pile lies,
+[17:53.340 --> 17:55.340]  upon lies, upon deception,
+[17:55.340 --> 17:57.340]  because now it says,
+[17:57.340 --> 17:58.340]  I don't swear.
+[17:58.340 --> 17:59.340]  I don't swear.
+[17:59.340 --> 18:01.340]  I grew up by the water.
+[18:01.340 --> 18:03.340]  God, I will not swear,
+[18:03.340 --> 18:05.340]  and it can tell you any lie.
+[18:05.340 --> 18:07.340]  That's how unbelievers lie.
+[18:07.340 --> 18:10.340]  If personally it's a real child of God,
+[18:10.340 --> 18:12.340]  above all things,
+[18:12.340 --> 18:15.340]  my brethren swear not.
+[18:15.340 --> 18:18.340]  Neither by heaven,
+[18:18.340 --> 18:20.340]  neither by the earth,
+[18:20.340 --> 18:24.340]  neither by any of the oaths,
+[18:24.340 --> 18:26.340]  any of the oaths,
+[18:26.340 --> 18:32.340]  but let your ye be ye,
+[18:32.340 --> 18:36.340]  and your nay, nay,
+[18:36.340 --> 18:41.340]  let's eefore into condemnation.
+[18:41.340 --> 18:42.340]  Look at number two.
+[18:42.340 --> 18:48.340]  Number two is the pronounced condemnation
+[18:48.340 --> 18:54.340]  for swearing by anything.
+[18:54.340 --> 18:56.340]  Again, remember,
+[18:56.340 --> 19:00.340]  the sinner is condemned already,
+[19:00.340 --> 19:03.340]  whether he swears or he does not swear.
+[19:03.340 --> 19:06.340]  Remember, a liar,
+[19:06.340 --> 19:09.340]  a thief, a robber,
+[19:09.340 --> 19:11.340]  a drunkard,
+[19:11.340 --> 19:12.340]  remember,
+[19:12.340 --> 19:15.340]  men that can meet
+[19:15.340 --> 19:17.340]  in royalty with men.
+[19:17.340 --> 19:19.340]  So the man, remember,
+[19:19.340 --> 19:21.340]  lesbians, remember,
+[19:21.340 --> 19:23.340]  all those people are condemned already,
+[19:23.340 --> 19:25.340]  whether they swear or they don't swear,
+[19:25.340 --> 19:28.340]  but now the believer
+[19:28.340 --> 19:32.340]  who has passed from death on to life,
+[19:32.340 --> 19:34.340]  the believer who has passed
+[19:34.340 --> 19:39.340]  from condemnation on to live eternal,
+[19:39.340 --> 19:41.340]  who have been told condemnation
+[19:41.340 --> 19:43.340]  has been taken away.
+[19:43.340 --> 19:47.340]  So make sure you don't swear
+[19:47.340 --> 19:49.340]  or be the Lord,
+[19:49.340 --> 19:52.340]  so that you will not have
+[19:52.340 --> 19:55.340]  the condemned condemnation
+[19:55.340 --> 19:58.340]  it tells us in James chapter five verse 12,
+[19:58.340 --> 20:01.340]  but above all things,
+[20:01.340 --> 20:03.340]  my brethren,
+[20:03.340 --> 20:05.340]  swear not.
+[20:05.340 --> 20:08.340]  If you find somebody
+[20:08.340 --> 20:11.340]  then anything is says,
+[20:11.340 --> 20:14.340]  he swears by heaven.
+[20:14.340 --> 20:18.340]  He swears by his head.
+[20:18.340 --> 20:23.340]  He swears by his father on earth.
+[20:23.340 --> 20:26.340]  He swears by the lesbians
+[20:26.340 --> 20:28.340]  he has towards his mother.
+[20:28.340 --> 20:31.340]  He swears profusely.
+[20:31.340 --> 20:36.340]  It's a very wrong to call him brother.
+[20:36.340 --> 20:39.340]  It's a very wrong to call her sister.
+[20:39.340 --> 20:42.340]  She doesn't show the life
+[20:42.340 --> 20:44.340]  of the brethren.
+[20:44.340 --> 20:45.340]  My brethren,
+[20:45.340 --> 20:48.340]  it says swear not.
+[20:48.340 --> 20:50.340]  Neither by heaven,
+[20:50.340 --> 20:52.340]  neither by the earth.
+[20:52.340 --> 20:57.340]  It says neither by any other oath.
+[20:57.340 --> 21:01.340]  But let your year be year.
+[21:01.340 --> 21:04.340]  The same, the brief,
+[21:04.340 --> 21:07.340]  don't talk too much.
+[21:07.340 --> 21:10.340]  In too many words,
+[21:10.340 --> 21:13.340]  they are one that's not seen.
+[21:13.340 --> 21:16.340]  And I want to talk and talk and talk.
+[21:16.340 --> 21:18.340]  Without break,
+[21:18.340 --> 21:21.340]  without checks,
+[21:21.340 --> 21:23.340]  without any caution,
+[21:23.340 --> 21:25.340]  it was seen,
+[21:25.340 --> 21:26.340]  it was seen.
+[21:26.340 --> 21:27.340]  That's why it says,
+[21:27.340 --> 21:29.340]  let it be year, year.
+[21:29.340 --> 21:31.340]  And you can't stop there.
+[21:31.340 --> 21:32.340]  Or knee, knee.
+[21:32.340 --> 21:34.340]  And you can't stop there.
+[21:34.340 --> 21:36.340]  So, if you ask,
+[21:36.340 --> 21:40.340]  if you fall into condemnation?
+[21:40.340 --> 21:42.340]  Well, looking at number three.
+[21:42.340 --> 21:43.340]  Number three,
+[21:43.340 --> 21:48.340]  is the punishable cowardice.
+[21:48.340 --> 21:51.340]  Swear us for anyone.
+[21:51.340 --> 21:55.340]  Actually, don't swear the cowardice.
+[21:55.340 --> 21:56.340]  They're cowardice.
+[21:56.340 --> 21:59.340]  They fear something.
+[21:59.340 --> 22:01.340]  They've done something,
+[22:01.340 --> 22:03.340]  they're practicing the lives
+[22:03.340 --> 22:07.020] ptually in the way that their lives are not above both.
+[22:07.020 --> 22:14.460]  And you don't even know them to shine for honesty and to shine
+[22:14.460 --> 22:20.020]  for distinctive truthfulness and already something has
+[22:20.020 --> 22:25.440]  formed. And even before the conversation goes on,
+[22:25.440 --> 22:31.240]  too far is so much afraid, they would discover this is not a
+[22:31.240 --> 22:37.360]  Humball person that if something has gone wrong that will say you know I'm
+[22:37.360 --> 22:47.640]  sorry I was careless I'm sorry I was thoughtless I'm sorry I was not
+[22:47.640 --> 22:58.360]  mindful of what I was doing and I did that but they're not bulge enough to
+[22:58.360 --> 23:05.760]  be able to say that that they're sorry sorry has gone out of their vocabulary
+[23:05.760 --> 23:12.920]  they already imagined if I accept that before my husband they're not
+[23:12.920 --> 23:19.040]  believing that God will take control that the hearts of husbands and the
+[23:19.040 --> 23:24.560]  hands of kings and the hands of the Lord to turn it with them so ever he
+[23:24.560 --> 23:32.840]  wants and wants to confront them as my dear how you about this and there's so
+[23:32.840 --> 23:40.280]  much of fear because my discover that there are killing thoughtless you begin
+[23:40.280 --> 23:48.640]  to swear that's not the life of a true believer that's a coward or maybe the
+[23:48.640 --> 23:57.400]  wife in accidentally looking at you know the pockets of the husband this
+[23:57.400 --> 24:06.720]  coverage in later that is implicating and the wife has read that through and
+[24:06.720 --> 24:14.160]  the wife is only so my husband there's a holiness man sanctification man so
+[24:14.160 --> 24:23.400]  he answered this is catching in the cover and she keeps the letter and now as they
+[24:23.400 --> 24:30.920]  were talking on other things neutral nothing implicating the wife said I wanted
+[24:30.920 --> 24:38.360]  to ask her a question and then she is thinking what will that be and bring
+[24:38.400 --> 24:44.800]  out a letter and discovered this in your pocket what are you doing why are you
+[24:44.800 --> 24:50.560]  looking at my pocket what are you searching for give me that letter I read this
+[24:50.560 --> 24:59.800]  one to you and show you the color of your Christian profession and I know I
+[24:59.800 --> 25:07.800]  begins to read that kind of deity communication with another woman and
+[25:07.800 --> 25:16.800]  here is the couch because she thinks the wife might come up with begins to
+[25:16.800 --> 25:27.040]  swear that's a couch why don't you say my wife prayed for me it was in my
+[25:27.040 --> 25:33.960]  thoughtless stage and actually you've not seen enough since you're seen in
+[25:33.960 --> 25:41.160]  literal let me tell you the whole story clear your conscience so that you live
+[25:41.160 --> 25:49.760]  without a face your conscience toward God and towards your wife and everything will
+[25:49.760 --> 25:55.160]  be settled she'll be unhappy she'll might cry she might so okay so you need this
+[25:55.160 --> 26:01.480]  to me but don't be a coward the coward that you're lying to cover up but
+[26:01.480 --> 26:08.320]  cowardice is punishable and then you're continuing to swear before anyone well
+[26:08.320 --> 26:14.960]  you're keen at much you chapter 26 and I'm reading from verse 73 much you
+[26:14.960 --> 26:26.400]  26 but 73 and after a while came on to him is Peter the day that's
+[26:26.400 --> 26:38.200]  shoot by and said to Peter surely thou also asked one of them for the speech
+[26:38.200 --> 26:47.720]  be read be read the look at verse 74 and in verse 74 then began he took
+[26:47.720 --> 26:59.120]  curse and to swear began he took curse and to swear well it's reaching in the
+[26:59.120 --> 27:09.920]  Bible and it's reaching by Matthew a colleague of Peter he's reaching by another
+[27:09.920 --> 27:17.800]  apostle concerning this apostle and so it's not and his name is mentioned in
+[27:17.800 --> 27:25.000]  also times when I preach and I make use of these illustrations and mention this
+[27:25.000 --> 27:30.880]  and mention that some people say well the pastor now is not preaching a
+[27:30.880 --> 27:36.960]  classical way was classical preaching classical preaching is the preaching that
+[27:36.960 --> 27:44.520]  goes above the head and the shoulder of everyone no application to anyone but
+[27:44.520 --> 27:53.360]  here this is Holy Ghost directed inspired writing and we're told about Peter
+[27:53.360 --> 28:02.960]  that he began to curse saying I know not the man and immediately the
+[28:02.960 --> 28:12.640]  cook look at verse 75 in verse 75 and Peter remember the words of Jesus
+[28:12.640 --> 28:23.880]  which says unto him before the cock crow thou shalt deny me tries and it
+[28:23.880 --> 28:35.200]  went out and went bitterly cowardice now when you are done something wrong and
+[28:35.200 --> 28:43.480]  you have said I know not the man if it is of Peter he remembered the words of
+[28:43.480 --> 28:55.680]  Jesus when your thoughtless mindless living and talking without caution and you
+[28:55.680 --> 29:05.160]  do something contrary to what Christ your Lord has taught do you ever remember
+[29:05.880 --> 29:13.080]  all that you've heard or that you're learning do you ever remember every
+[29:13.080 --> 29:22.140]  scene you've learned were just finished the walkers conference and in that
+[29:22.140 --> 29:30.160]  walkers conference the Lord helped us to dig it out to remember that was saying
+[29:30.160 --> 29:37.760]  to preach the gospel to everyone whether they are kings or priests or
+[29:37.760 --> 29:44.560]  princes in fact you remember what we read about the priests and a great
+[29:44.560 --> 29:53.160]  company of the priests while would be the age to the faith and I emphasize at
+[29:53.160 --> 30:02.040]  the spirit of God let that in our meetings were not being invite in priests would
+[30:02.040 --> 30:10.160]  not have the gospel to just come and grace the occasion no no no from now on there's
+[30:10.160 --> 30:16.600]  no priests been invited there's no false prophet been invited there's no
+[30:16.600 --> 30:25.240]  figure high on being invited to grace any occasion will preach the gospel
+[30:25.240 --> 30:30.880]  onto them and if they were not here the gospel there's no point bringing them
+[30:30.880 --> 30:40.560]  there we're not going to use sinners to bring and see us and then make use of
+[30:40.560 --> 30:48.360]  them like the Sardin team through the each the Sardin take advantage of them
+[30:48.360 --> 30:54.720]  and through the Sardin into the dose me we're not going to do that anyone we're
+[30:54.720 --> 31:02.520]  going to invite we're not using anybody their name their honor their
+[31:02.520 --> 31:10.800]  authority their position just to use them is on Christianly and the New Testament
+[31:10.800 --> 31:19.160]  believers didn't do that the people that came Felix invited Paul and then he
+[31:19.160 --> 31:25.400]  said he wanted to hear about the faith and Paul the Apostle even though he was
+[31:25.400 --> 31:33.440]  a seminary priest not then and he was still in chains and these Felix and
+[31:33.440 --> 31:42.040]  authority I had to release him or to keep him bound but Paul did not look for
+[31:42.040 --> 31:50.920]  any favor from him and I said began to receive of righteousness judgment
+[31:50.920 --> 32:02.800]  or calm and of sobriety Felix trembled that's the example we have so we as we
+[32:02.800 --> 32:10.040]  preach the word we go by what we've learned from the word of God we remember
+[32:10.040 --> 32:16.720]  remember the word that Christ had spoken so we're not just coming on you know
+[32:16.720 --> 32:25.520]  crusade and evangelism GCK everything for Gettin everything our Lord had said
+[32:25.520 --> 32:34.680]  we must remember and now it says when you remember that he had denied the
+[32:34.680 --> 32:44.800]  Lord and Jesus had said who so ever denied me before man I will deny before my
+[32:44.800 --> 32:52.560]  father which is in heaven and before the holy angels if you have denied the
+[32:52.560 --> 32:59.280]  Lord in the office you have denied the Lord your family you have denied the
+[32:59.280 --> 33:07.760]  Lord your community may be more strong Peter did that but his repentance came
+[33:07.760 --> 33:20.360]  was sorrow or tears and it went out and wet not just wet the wet be telling I pray
+[33:20.360 --> 33:31.040]  God will make us sincere conscientious believers in Jesus name second Timothy chapter
+[33:31.040 --> 33:38.880]  2 I'm reading from verse 12 second Timothy chapter 2 verse 12 if we suffer we
+[33:38.880 --> 33:50.640]  shall also reign within if we deny him he also will deny us so if you deny the
+[33:50.640 --> 33:57.640]  Lord you deny it's doctrine you deny the life that you believe or to live and
+[33:57.640 --> 34:03.960]  then your swan is one is one is so that people can believe your life you will deny
+[34:03.960 --> 34:12.880]  you if you don't repent and on the other side you will not be in heaven it tells us
+[34:12.880 --> 34:20.560]  him was touching him was touching if we believe not yet here by death faithful he
+[34:20.560 --> 34:29.920]  cannot deny himself we're coming to point number two point number two sell not
+[34:29.920 --> 34:38.800]  honesty for the earthly there are some ugly things people want and because of
+[34:38.800 --> 34:47.640]  that the sale honesty there there is honest and the swear over that the Lord is
+[34:47.640 --> 34:55.400]  saying don't do that if you believe but remember remember that if you are honest
+[34:55.400 --> 35:04.560]  it's good but if you are not born again honesty on a non-believer is seen
+[35:04.560 --> 35:15.000]  we're not here to heaven honesty when it is a theory solved an outcome of the
+[35:15.000 --> 35:22.080]  believer's life that's what takes you to heaven not just honesty in a
+[35:22.080 --> 35:29.920]  solution you know there are atheists who try to be honest there are seniors who
+[35:29.920 --> 35:38.560]  try to be honest honesty alone without being poor in spirit without morning for
+[35:38.560 --> 35:45.800]  your passing and without being weak and lonely as cries whether I've been
+[35:45.800 --> 35:51.400]  hungry for righteousness whether I've been merciful I've got a humiliation to
+[35:51.400 --> 35:59.520]  you in salvation and without being pure in heart honesty alone by itself cannot
+[35:59.520 --> 36:07.600]  take you to heaven it must be built on the foundation of being a believer in
+[36:07.600 --> 36:15.280]  the Lord it tells us in my future to five but start to six neither
+[36:15.280 --> 36:26.080]  shout thou swear by thy hedge because thou can't not make one ear white or
+[36:26.080 --> 36:34.760]  black but start to seven it says but here is the Lord talking but here is your
+[36:34.760 --> 36:41.120]  Lord talking to you let your communication your conversation let your
+[36:41.120 --> 36:50.440]  utterance let your discussion but ye ye nay nay for whatsoever is more than
+[36:50.440 --> 36:58.480]  these comments of evil it tells us in Philippians chapter four reading from verse
+[36:58.480 --> 37:05.600]  eight Philippians chapter four verse eight it says finally bread drain you see
+[37:05.600 --> 37:13.880]  this is talking to bread drain because whatsoever things are true even if it's
+[37:13.880 --> 37:19.840]  seen I tell the truth once in a while that doesn't take him to heaven and what
+[37:19.840 --> 37:27.960]  so ever things are honest even if it's seen I it's honest once in a while I had a
+[37:27.960 --> 37:38.080]  fame you know honest honest honest man this man went to buy a thing at the
+[37:38.080 --> 37:45.480]  grocery and they put everything that she had bought that day they put it into a
+[37:45.480 --> 37:54.440]  carton and close the carton but in giving him the carton a carton of forty but
+[37:54.440 --> 38:02.280]  they made a mistake they gave him a carton of currency the money did and during
+[38:02.280 --> 38:06.360]  that day because they were pushing the money in that other carton but
+[38:06.360 --> 38:12.120]  mistakenly they chewed that carton of currency of money had currency and it
+[38:12.120 --> 38:18.800]  gave it to him and he put it in his booth without opening he got back home and
+[38:18.800 --> 38:25.920]  opened the carton and low and behold filled with money not what he had bought
+[38:25.920 --> 38:36.000]  and so he drove back to that shop and said if you take a look at the
+[38:36.000 --> 38:42.680]  carton you give me it's all you and during the day and they were so happy they
+[38:42.680 --> 38:51.160]  said this is honesty and they said in an age like this for you to bring this back
+[38:51.160 --> 38:59.240]  how could we have traced that and so they said they got the carton of money back
+[38:59.240 --> 39:05.240]  and they said please we need to take your picture so that we can
+[39:05.240 --> 39:13.240]  glue this to the rest of the world so that we will know people are still honest
+[39:13.240 --> 39:21.160]  today it's like no I don't want my picture that's you know the woman I had and
+[39:21.160 --> 39:28.920]  the car is not my wife I mean running on out in Lupina with her and if you
+[39:28.920 --> 39:35.360]  take my picture on her you're she you're showing my honesty to the world it
+[39:35.360 --> 39:43.800]  will backfire the point is a sinner can be honest in some areas of life but
+[39:43.800 --> 39:50.040]  seeing us are still and he knew that he knew that he said no don't take my
+[39:50.040 --> 39:55.440]  picture and you're going to take my picture of this woman I'm running around
+[39:55.440 --> 40:06.440]  ways as for money honest as for life family very much dishonest and so it's
+[40:06.440 --> 40:14.800]  not enough to pick an isolated world like honesty and see I am honest I
+[40:14.800 --> 40:22.400]  about shall I finally brethren whatsoever things are true whatsoever things are
+[40:22.400 --> 40:31.800]  honest whatsoever things are jobs whatsoever things appear whatsoever things are
+[40:31.800 --> 40:40.960]  good report whatsoever things are lovely if there be any any virtue and if
+[40:40.960 --> 40:48.840]  there be any praise thing on these things look at verse nine and the God at those
+[40:48.840 --> 41:00.560]  things which he have both learned and received and heard and seen in me too and
+[41:00.560 --> 41:09.240]  the God of peace shall be with you look at three things say number one number one
+[41:09.240 --> 41:21.200]  sacrifice not honest truthfulness for ugly gain whatever gain might come think
+[41:21.200 --> 41:32.320]  about what what gain up do people have by sacrificing honest truthfulness
+[41:32.320 --> 41:47.680]  intangible gain temporary gain material gain athlete gain or rewardable gain
+[41:47.680 --> 41:57.120]  but don't sacrifice honest truthfulness for ugly gain number two number two sell
+[41:57.120 --> 42:08.560]  not heavenly treasure for ugly gifts ugly gifts heavenly treasure that will last forever
+[42:08.560 --> 42:19.880]  and ever ugly gauge us for a moment number three number three is seen not in the
+[42:19.880 --> 42:31.240]  hidden things for athlete goals look at number one number one sacrifice not honest
+[42:31.240 --> 42:43.080]  truthfulness for ugly gain as we look at the words of the Lord it tells us
+[42:43.080 --> 42:53.640]  someone some fifteen reading from verse one some fifteen verse one Lord who shall
+[42:53.640 --> 43:03.600]  abide in the tabanacle who shall dwell in the holy heal look at this verse two in
+[43:03.600 --> 43:12.480]  verse two he was asking the question from the Lord the you ever ask the Lord such a
+[43:12.480 --> 43:19.480]  question you're in the shop you're in the market you're in the office you're in the
+[43:19.480 --> 43:30.200]  private you're with him man not your husband the woman not your wife are you
+[43:30.200 --> 43:40.840]  carrying on something do you ever ask yourself if this will land you on the other
+[43:40.840 --> 43:49.480]  side of our land you in heaven Lord who will come to dwell with you forever he
+[43:49.480 --> 43:59.560]  that's walketh righteousness and walketh righteousness and speaketh the truth in
+[44:00.360 --> 44:12.040]  his heart the psychologist and the world they have what is called lie detector if somebody
+[44:12.040 --> 44:21.960]  was telling it lie they ask you know how AI and technology is going that will detect that
+[44:22.840 --> 44:31.400]  don't you think if the people of the world scientifically can detect lies don't you
+[44:31.400 --> 44:40.760]  think that God of heaven the creator of the heavens and the earth has a more powerful lie detector
+[44:40.760 --> 44:46.760]  the people that get to heaven are the people of the people that just sweat sweat sweat I sweat by
+[44:47.160 --> 44:53.880]  heaven I sweat by this I'm like that that I am not important not swearing just tell the truth
+[44:53.880 --> 45:05.080]  the truth in your heart it tells us in first Peter chapter two reading there from verse 11
+[45:05.160 --> 45:14.920]  first Peter chapter two verse 11 dearly beloved I besieged you as strangers and pilgrims of
+[45:14.920 --> 45:25.880]  stain from fleshly lusts which war against the soul look at verse 12 in verse 12 having your
+[45:25.880 --> 45:38.520]  conversation honest among the Gentiles happy your conversation honest your communication honest
+[45:39.080 --> 45:52.120]  among Gentiles that whereas the speak against you as evil deers they may by your good works
+[45:52.200 --> 46:03.160]  which they shall behold glorify God in the day of visitation look at number two here number two
+[46:03.160 --> 46:16.520]  sell not heavenly treasure for earthly gifts why do people lie they want some earthly gift
+[46:17.400 --> 46:27.240]  what do people go astray and they go after things they want to lie about later there is
+[46:27.240 --> 46:37.560]  you know an earthly gift they're pursuing why do people have to give up their heavenly treasure
+[46:38.520 --> 46:47.160]  because they want this thing so more and they're thoughtless they are not mindful of what that
+[46:47.160 --> 47:01.160]  thing might cost them in a Genesis chapter 25 or statue Genesis 25 or statue and is a search
+[47:01.880 --> 47:13.080]  to Jacob feed me I pray thee with that same red potage for I am fed
+[47:14.040 --> 47:26.600]  therefore was his name called Edom but that's one in but that's one and Jacob said sell me this day
+[47:27.560 --> 47:37.960]  the bath by bath right hold on these were twin brothers I'm hungry can you give me
+[47:38.040 --> 47:48.680]  part of that red potage I'm like fainting that should be the after all there are brothers and
+[47:48.680 --> 47:54.920]  each Jacob want to show us vitality to his brother that's the normal scene take what you want
+[47:55.480 --> 48:06.040]  and each and go is it without having to sell anything there are give and take in a human
+[48:06.760 --> 48:14.760]  relationship and if your brother needs something that you have and his legit image is your brother
+[48:14.760 --> 48:25.640]  we don't have to sell anything if we need what you have and you are a real believer a real child
+[48:25.720 --> 48:33.640]  of God and we have a need can you lend us this give up that that's all right but Jacob
+[48:34.920 --> 48:47.000]  it do be your streaky man himself sell sell me this day by bath right do you do that do you
+[48:47.000 --> 48:55.640]  check advantage of other people when they're weak when they're sick when they're fainting when
+[48:55.640 --> 49:05.880]  they're hungry when they niche and you know that you are the final point of appeal give me this
+[49:05.880 --> 49:15.640]  give me this and now you're waiting for that hour and you've been eyeing this scene for such a
+[49:15.640 --> 49:26.120]  long time give me this all right your heart to sell your bath right onto me I reminded you
+[49:26.120 --> 49:37.640]  that we learnt about marriage last week last Sunday without DD Tadeel's fellowship it should not
+[49:38.280 --> 49:47.880]  be that husband and wife husband and wife husband and wife my wife can you give me this and
+[49:47.880 --> 49:58.840]  you have anyone that can give that yes I'll give you on one condition that you give this pay for
+[49:58.840 --> 50:09.560]  each by giving me this you're taking advantage of the man and man if you're you know so passionate
+[50:09.560 --> 50:18.680]  desires driving for that thing and so can I promise you without thinking because of what you want
+[50:18.680 --> 50:31.720]  you'll be like playing games is so and Jacob my husband really really I need this promise me
+[50:31.720 --> 50:40.920]  can you give me this yes I can and I will but on this condition give me this does no more
+[50:41.000 --> 50:53.560]  husband and wife your bargaining that buying and selling if marriage is marriage the woman belongs to
+[50:53.560 --> 51:05.080]  the husband entirely whether he gives anything or does not give anything because you're together
+[51:05.640 --> 51:15.480]  watch your heart belongs to her what she has belongs to him and I slow back in it's this a game
+[51:15.480 --> 51:24.920]  of Jacob and isop that is playing out in many families and they are love for each other what
+[51:24.920 --> 51:33.880]  you give what you don't give is conditional Jacob said sell me this day that my thread look at
+[51:33.880 --> 51:47.880]  the statue to the statue to an isop said before I am at the point to die that man was thoughtless
+[51:49.080 --> 51:58.360]  we can fast for one day is so at not faster for one day we can even fast for three days is so at
+[51:58.360 --> 52:07.240]  not faster for three days we can fast for seven days we can fast for even forty days is so at
+[52:07.240 --> 52:17.720]  not faster too long but not be cold I am at the point to die and watch profit shall this
+[52:18.440 --> 52:29.960]  but right due to me look at the 33 and Jacob said swear I won't just take your word for it
+[52:29.960 --> 52:39.720]  because days begin we need to see which was swearing and the man without thinking of his future
+[52:39.960 --> 52:53.720]  no thinking of the worth and the value of the birthright Jacob said swear to me that to this day
+[52:53.720 --> 53:03.560]  and he swear on to him the Lord is telling us it would be so passionate and desires of wanting
+[53:03.560 --> 53:13.640]  something that anybody a close person a far away person you want that thing so much that
+[53:13.640 --> 53:20.920]  you have to swear if I don't have that thing I have salvation if I don't have that thing I have
+[53:20.920 --> 53:27.880]  the joy of salvation if I don't have that I have the peace that passes understanding if I don't
+[53:27.960 --> 53:34.840]  have that thing I have the love of God in my heart if I don't have that thing I have rewatch
+[53:34.840 --> 53:42.840]  in glory and all that is much more than any man any woman on earth and give unto you swear
+[53:43.720 --> 53:56.360]  not at all and you know he swore on to him and his soul is birthright unto Jacob you will not
+[53:56.360 --> 54:07.560]  sell your birthright look at Hebrews chapter 12 reading from verse 14 Hebrews chapter 12 verse 14
+[54:09.320 --> 54:19.480]  follow peace with all men but without compromise without having to sell anything and holiness without
+[54:19.480 --> 54:28.680]  which no man shall see the Lord look at verse 15 but 15 looking diligently
+[54:28.680 --> 54:43.480]  less any man any man fail of the grace of God less any root of bitterness springing up trouble you
+[54:43.480 --> 54:57.560]  and thereby many be defiled verse 16 in verse 16 less their beam any funicator or profane person
+[54:57.560 --> 55:12.920]  as iso who for one muscle of meat not even three meals of a day now the meals of one week now the
+[55:12.920 --> 55:26.920]  meals of one year just one muscle search is birthright verse 17 in verse 17 for you know how that
+[55:26.920 --> 55:39.960]  after word when he would have inherited the blessing he was rejected for he found no place of
+[55:39.960 --> 55:50.440]  free paintings though if so teach carefully with cheers look at number three number three here
+[55:51.480 --> 56:03.560]  same notch in the heating things for athlete goals the people that have some goals and their
+[56:03.560 --> 56:12.680]  passionate about that goal to the point that secretly they'll pay any price
+[56:14.200 --> 56:25.400]  pain price worth money that's terrible but pain price or their body that's terrible pain
+[56:25.480 --> 56:38.520]  price will be a soul that is the most terrible sin not in the heating things for athlete
+[56:39.240 --> 56:49.080]  goals heating things and we're looking at the vehicles chapter six verse two the
+[56:49.080 --> 57:02.920]  physicals chapter six reading from verse two if it's so seen and commit a trespass against the
+[57:02.920 --> 57:17.160]  Lord and lie unto his neighbor in that which was delivered him to keep or in a fellowship or
+[57:17.160 --> 57:30.600]  in a scene taken away by violence or have deceived his neighbor look at verse three in verse three
+[57:30.600 --> 57:42.360]  or have found that which was lost and lies concerning each and swear it and swear it and
+[57:42.360 --> 57:55.400]  swear it firstly in any of all these that a man doeth sin in a daring he sees is taking
+[57:55.400 --> 58:04.440]  something and he's wearing concerning that look at verse four in verse four then it shall be
+[58:05.160 --> 58:18.760]  because he has seen and is guilty that he shall restore that which he took violently away
+[58:19.640 --> 58:33.640]  or the thing which he has deceitfully got him or that which was delivered him to kill or that
+[58:33.720 --> 58:46.200]  of the lost thing which he found verse five it says of all that about which he has sworn
+[58:46.840 --> 58:55.320]  firstly swearing swearing I receive I reach have anything to do with that and is sworn in heaven
+[58:55.320 --> 59:05.400]  and earth swallowing by us lay or heavenly siege I get a swallowing firstly he shall even restore
+[59:05.400 --> 59:19.080]  each in the principle and shall and shall arch the feast patch more there unto and give each onto
+[59:19.160 --> 59:32.360]  him to whom it appertained in the day of his trespass offering when a person has sworn to
+[59:32.360 --> 59:40.760]  sit fully and firstly what he wants to make right what good and remembers that getting to heaven
+[59:40.840 --> 59:51.880]  is not cheap getting to heaven requires that I correct my ways I clean up my life I make necessary
+[59:51.880 --> 01:00:01.160]  restitution he does that wholeheartedly and makes the restitution so that all that he has
+[01:00:01.160 --> 01:00:11.880]  sold himself his soul his life even is his family that he has sold he has to come back to
+[01:00:11.880 --> 01:00:22.040]  God and have he had and he conscience void of a face toward God and toward man some 24
+[01:00:22.600 --> 01:00:31.800]  while you keen at verse three some 24 verse three we shall ascend into the heal of the Lord
+[01:00:31.800 --> 01:00:40.840]  or we shall stand in his holy place is talking about getting to heaven verse four it says he
+[01:00:40.840 --> 01:00:56.120]  that has clean hands and pure heart who has not lifted up his soul unto vanity no swan no swan
+[01:00:56.120 --> 01:01:05.640]  no swan deceitfully look at verse five in verse five he shall receive the blessing from the
+[01:01:05.640 --> 01:01:17.000]  Lord and righteousness from the God of his salvation what comes to your point number three speech
+[01:01:17.880 --> 01:01:25.480]  without hypocrisy or evil one again turn around
+[01:01:25.880 --> 01:01:39.800]  recreated reformed and a real child of God is not leaving by the watch of Christ and his speech is
+[01:01:39.800 --> 01:01:49.400]  without hypocrisy his speech is without evil in my church of the five but started seven
+[01:01:49.480 --> 01:01:58.440]  my church of the five was started seven but let your communication be yeah yeah or
+[01:01:58.440 --> 01:02:07.240]  talking to his some people your conversation was talking to those or born again the bread ran
+[01:02:07.240 --> 01:02:16.200]  the children of God was it said so you'll be the children of God let your conversation
+[01:02:19.400 --> 01:02:31.560]  ever is more than these comments of evil James chapter five in him from verse 12
+[01:02:32.680 --> 01:02:43.480]  but above all above all the works we do above all the running around that we do above all the
+[01:02:43.960 --> 01:02:56.760]  religious activities above all things my brethren swear not neither by heaven neither by the earth
+[01:02:57.800 --> 01:03:10.840]  neither by any other oath but let your year be year and your nebony less she fall into condemnation
+[01:03:10.920 --> 01:03:21.400]  look at three things say number one we're looking at the standard of heaven on earth number two we're
+[01:03:21.400 --> 01:03:34.840]  looking at the spirit of holiness without evil number three our speaking with hearts on eternity
+[01:03:34.920 --> 01:03:42.040]  that's where you speak you're here on earth but you're looking at eternity your conscious you're
+[01:03:42.040 --> 01:03:51.560]  mindful of eternity all the time that you speak all the time you're talking whether you're talking
+[01:03:51.560 --> 01:03:57.800]  with somebody familiar or somebody unfamiliar whether you're talking on religion or you're talking
+[01:03:57.880 --> 01:04:05.000]  on righteousness or you're talking on just just normal thing always be conscious that your
+[01:04:05.000 --> 01:04:14.680]  heart is on eternity look at number one number one the standard of heaven on earth
+[01:04:16.440 --> 01:04:23.720]  well you're keen at collusion chapter three and I'm reading from verse one collusion chapter three
+[01:04:23.800 --> 01:04:32.680]  verse one it says if he then be resume with Christ see those things which are above where Christ
+[01:04:33.640 --> 01:04:46.360]  seated on the right hand of God in verse two it says set your affection on things above don't allow
+[01:04:47.080 --> 01:04:57.400]  your affection for things on earth to override overcome overthrew your affection for things above
+[01:04:57.400 --> 01:05:06.760]  set your affection on things above not on things on the earth look at verse three in verse three for
+[01:05:06.760 --> 01:05:18.360]  ye are dead are you dead to the things of the world dead to the flattery of the world dead to all
+[01:05:18.360 --> 01:05:27.720]  the offers of the world dead to all the ingredients and the praise of the world for ye are dead and your life
+[01:05:28.200 --> 01:05:39.000]  is huge what Christ in God in verse four it says in verse four that when Christ who is our life
+[01:05:39.000 --> 01:05:52.440]  shall appear then shall he also appear with him in glory if you have that standard of heaven on
+[01:05:53.400 --> 01:06:01.240]  earth all the time first John chapter three I'm reading from verse one in first John chapter three
+[01:06:01.240 --> 01:06:14.520]  verse one behold what man of love the father as bestowed upon us that we should be called the
+[01:06:14.520 --> 01:06:26.040]  sons of God therefore the world knows us not because it knew him not if you're looking for the
+[01:06:26.040 --> 01:06:35.080]  praise of the world you'll be swearing unnecessarily if you're looking for permission by the people of
+[01:06:35.080 --> 01:06:42.440]  the world if you if you're thinking looking good and looking great to the people of the world you'll
+[01:06:42.440 --> 01:06:50.280]  forget the standard of heaven on earth but when you know the world knew him not and you're not
+[01:06:50.280 --> 01:06:58.120]  you know I've been popular in the world look at verse two in verse two it says beloved now
+[01:06:58.120 --> 01:07:07.320]  are we the sons of God and it was not yet appear what we shall be but we know that when
+[01:07:07.400 --> 01:07:17.560]  he shall appear we shall be like him for we shall see him as he is look at verse three in verse three
+[01:07:17.560 --> 01:07:26.840]  and every man remembers every time to have the standard of heaven on earth and every man who
+[01:07:27.560 --> 01:07:41.320]  says mind on things of every man that has this hope in him purifies himself even as he is
+[01:07:41.320 --> 01:07:50.040]  pure and you realize when he brought Jesus to Caiaphas and to Pilate and to all those people
+[01:07:50.040 --> 01:07:59.400]  that were examining him to condemn him when there was no fault in him and you know wanted him
+[01:07:59.400 --> 01:08:09.320]  are you the son of God he didn't contradict each is message I swear to heaven I am the son of God
+[01:08:09.320 --> 01:08:19.640]  and just said thou says are you a king it is where for this reason was I born and for this cause
+[01:08:19.640 --> 01:08:29.400]  I came into the world that all the so follow me or follow after the truth he led by what he
+[01:08:29.400 --> 01:08:39.400]  taught and every man that has this hope in him purifies himself even as he cries our
+[01:08:39.480 --> 01:08:51.000]  severe our Lord is pure look at number two number two here is the spirit of holiness without evil
+[01:08:51.000 --> 01:09:01.560]  the spirit of holiness without evil here we must come to one verse four we must come to one
+[01:09:02.520 --> 01:09:14.520]  and declare to be the son of God we're power according to the spirit of holiness according to
+[01:09:14.520 --> 01:09:23.960]  the spirit of holiness it's not just you know the action of holiness good the speech of holiness
+[01:09:24.520 --> 01:09:30.360]  the spirit even the attitude even the inner thought even the inner
+[01:09:31.720 --> 01:09:42.360]  temper according to the spirit of holiness it tells us in second Corinthians chapter one
+[01:09:43.080 --> 01:09:54.520]  reading from verse 18 second Corinthians chapter one verse 18 but as God is true
+[01:09:55.640 --> 01:10:05.640]  our word toward you was not ye and nay verse 19 in verse 19
+[01:10:06.600 --> 01:10:21.000]  for the son of God Jesus Christ who was preached among you by us even by me and Silvenon
+[01:10:21.960 --> 01:10:36.520]  and Timothy was not ye and nay but in him was ye was 20 in verse 24 all the promises of God
+[01:10:36.520 --> 01:10:49.160]  in him are ye and in him amen unto the glory of God by us at number three now number three
+[01:10:49.240 --> 01:11:03.720]  here is our speaking with hearts on eternity a conversation with our hearts on eternity our
+[01:11:03.720 --> 01:11:12.920]  interaction whether we're interacting with whether you're interacting physically or you're
+[01:11:12.920 --> 01:11:27.240]  interacting over the media your interaction should be with your hearts on eternity if you
+[01:11:27.240 --> 01:11:37.560]  post something on the internet on the social media or the Facebook are these things that
+[01:11:38.120 --> 01:11:51.720]  will help you in eternity age the believers the restraining thing for eternity make the unbelievers
+[01:11:52.360 --> 01:12:02.680]  conscious of eternity or you just live in your life eternity is not factored into the equation
+[01:12:02.760 --> 01:12:11.880]  of your action of your behavior of your writing of your posting ways and posting that you're a
+[01:12:11.880 --> 01:12:22.760]  Christian so to say only on Sunday but outside the service there is no Christian value and there's
+[01:12:22.760 --> 01:12:32.760]  no Christ like virtue but if we're really a mean at this heaven we're talking about and preach
+[01:12:32.760 --> 01:12:40.520]  about and testify about my father says how many mentions if it was not so I would have told you
+[01:12:40.520 --> 01:12:47.960]  I go to prepare a place for you and if I go and prepare a place I will come again and receive
+[01:12:48.360 --> 01:12:56.840]  you unto myself so that where I am there you may be also a smile it was always on that and when
+[01:12:56.840 --> 01:13:03.320]  you were said on earth it was always having a smile on the heavenly father my father who
+[01:13:03.320 --> 01:13:10.840]  was saying to me it's always with me he has not left me alone everything is said everything is
+[01:13:10.840 --> 01:13:18.520]  deed everything everywhere you went you always had eternity on his heart if you have a follow
+[01:13:18.520 --> 01:13:27.240]  of Christ in your conversation your posting something on the social media in writing anything
+[01:13:27.240 --> 01:13:36.760]  in texting anything you know in the chance everything you are having your mind on eternity
+[01:13:36.760 --> 01:13:46.440]  our speaking with hearts on eternity it tells us in a second Corinthians chapter 5
+[01:13:47.160 --> 01:13:59.240]  meeting from verse 10 second Corinthians chapter 5 verse 10 for we must all we must all appear before
+[01:13:59.240 --> 01:14:12.760]  the judgment siege of Christ that everyone may receive the things done in his body according to
+[01:14:12.760 --> 01:14:23.640]  all that he has done according to all that he has done what people may not detach what people
+[01:14:23.720 --> 01:14:34.680]  may not identify with you the man is there in the corner and the one trying to make people not
+[01:14:34.680 --> 01:14:43.800]  believe the gospel not accept the gospel if the one that is pinching it did she bad picture
+[01:14:44.440 --> 01:14:52.280]  about the men of God who are preaching the truth of the world of God and you'll never identify him
+[01:14:52.280 --> 01:14:58.760]  with all that but he's the one he claims to be a follow of Christ and he's pushing the true
+[01:14:58.760 --> 01:15:06.600]  gospel down and all those things he puts on you know for the world to read and he discouraging people
+[01:15:06.600 --> 01:15:14.120]  from hearing the word of life eternal but you know well I'll appear before the judgment siege of
+[01:15:14.200 --> 01:15:23.560]  Christ that everyone may receive the things done in the body according to that he has done
+[01:15:23.560 --> 01:15:34.280]  whether it's be good or bad in verse 11 in verse 11 knowing them for the terror of the Lord
+[01:15:34.920 --> 01:15:42.520]  we persuade men or persuade men to believe the gospel we persuade men to or not the gospel or
+[01:15:42.520 --> 01:15:51.560]  persuade men to respect and honor the men of God who shows the way of salvation we don't run
+[01:15:51.560 --> 01:15:59.800]  them down so that people don't believe the gospel think about eternity have eternity on your
+[01:15:59.800 --> 01:16:09.480]  heart in everything that you do but were made to manifest unto God and I trust also I made
+[01:16:09.560 --> 01:16:22.600]  manifest in your own consciences and we're looking at some one 41 we're looking at verse 3 some one
+[01:16:22.600 --> 01:16:35.400]  for one verse 3 say to watch a lot before my mouth let me always remember eternity remember heaven
+[01:16:35.640 --> 01:16:47.160]  remember hell let's say born in hell that will be for all eternity and all unbelievers who die in
+[01:16:47.160 --> 01:16:57.160]  unbelief all swearers will swear to foresearch to the end of their lives and all backslides and all
+[01:16:57.160 --> 01:17:05.960]  you do not have their mind their heart on eternity and just act anyhow live anyhow and you're
+[01:17:05.960 --> 01:17:11.880]  not even conscious they don't believe the words of Jesus there's a place it's going to prepare
+[01:17:11.880 --> 01:17:19.400]  they don't believe the words of Jesus and these shall go into everlasting fire prepared for the devil
+[01:17:19.400 --> 01:17:27.400]  and these angels all such people when they get over there and it may be sooner that you think
+[01:17:27.400 --> 01:17:37.640]  they will regret that they didn't have their ears of the word of God and their heart on eternity
+[01:17:37.640 --> 01:17:47.480]  but the one who wants to get over this is sitting watch with Lord before my mouth keep the door
+[01:17:48.200 --> 01:17:58.040]  of my lips a good hymn when he keeps the door of your lips you remember the words of Jesus
+[01:17:59.080 --> 01:18:10.920]  swear not at all neither by heaven nor by the earth nor by Jerusalem because it's the city of
+[01:18:10.920 --> 01:18:20.440]  the king neither by your head because you cannot make one ear wide or black butch at every time
+[01:18:20.440 --> 01:18:29.640]  in everything in all places and every opportunity and chance let your yes the yes let your
+[01:18:29.640 --> 01:18:39.960]  no be no when you say no stand by that no when you say yes stand by that yes the grace of the
+[01:18:39.960 --> 01:18:48.520]  Lord the multiplied in every one of our lives in Jesus name let's rise up now and talk to the Lord
+[01:18:48.520 --> 01:18:58.280]  in prayer rise up talk to the Lord in prayer we've heard much from the words of our Lord
+[01:18:58.280 --> 01:19:08.280]  take those words onto the Lord and tell him O Lord help me to have a real born again experience
+[01:19:08.280 --> 01:19:17.800]  first not just I will not swear go beyond that make sure the foundation is right
+[01:19:18.440 --> 01:19:31.080]  blessed as the poor is spirit there's the kingdom of heaven blessed I did that man you're not making
+[01:19:31.080 --> 01:19:41.400]  a joke of sin your man sincerely you have contrition in the heart blessed I did that man
+[01:19:42.040 --> 01:19:53.160]  for they shall be comforted with real forgiveness submission and righteousness and blessed are the
+[01:19:53.160 --> 01:20:02.520]  meek you're teachable are you meek you're teachable but you shall inherit the earth blessed and
+[01:20:02.520 --> 01:20:12.040]  be the do hunger and thirst after righteousness this is right justice right just never from the
+[01:20:12.040 --> 01:20:23.720]  heart you're thirsty of that you hungry of that and blessed at the most sinful the way you
+[01:20:23.800 --> 01:20:33.160]  teach other people if you have received the mercy of the Lord in salvation and blessed are the
+[01:20:33.160 --> 01:20:43.160]  pure in heart for thee shall see God
+[youtube] Extracting URL: https://youtu.be/mDzTogy-86w
+[youtube] mDzTogy-86w: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] mDzTogy-86w: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://youtu.be/VnNOXtHn1gQ
+[youtube] VnNOXtHn1gQ: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] VnNOXtHn1gQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/UAZjOLB3c6U
+[ERR] yt-dlp failed for https://youtu.be/UAZjOLB3c6U?si=RZUJDJ1MO9HCFVKC
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/UAZjOLB3c6U']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/WMzjyAuwFZU
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/WMzjyAuwFZU
+[ERR] yt-dlp failed for https://youtu.be/WMzjyAuwFZU?si=E6fmyOYBx_rOPZzD
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/WMzjyAuwFZU']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/LYrA_2FlRkQ
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/LYrA_2FlRkQ
+[ERR] yt-dlp failed for https://youtu.be/LYrA_2FlRkQ?si=WuHfN2J96w6q5udO
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/LYrA_2FlRkQ']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/niLP7m4d_ZQ
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/niLP7m4d_ZQ
+[ERR] yt-dlp failed for https://youtu.be/niLP7m4d_ZQ?si=u_ZkDYSAEJeS_scb
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/niLP7m4d_ZQ']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/2eVxBUBhN5E
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/2eVxBUBhN5E
+» whisper tools/audio/kumuyi/Youtube_2eVxBUBhN5E_The_Speech_of_Saints_in_Christ_without_Swearing_Workers_Training_Pastor_W.F_Kumu.mp3 --model base --output_format srt --output_dir tools/subtitles/kumuyi
+[OK] Transcribed → Youtube_2eVxBUBhN5E_The_Speech_of_Saints_in_Christ_without_Swearing_Workers_Training_Pastor_W.F_Kumu.srt
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/mDzTogy-86w
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/mDzTogy-86w
+[ERR] yt-dlp failed for https://youtu.be/mDzTogy-86w?si=GJlAJMXyKjSGF2_0
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/mDzTogy-86w']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/VnNOXtHn1gQ
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/VnNOXtHn1gQ
+[ERR] yt-dlp failed for https://youtu.be/VnNOXtHn1gQ?si=K3W-Z6Yd9qnzOq-a
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/VnNOXtHn1gQ']' returned non-zero exit status 1.
+» yt-dlp --no-playlist --dump-json --skip-download --extractor-args youtube:player_client=web --cookies tools/cookies/youtube.cookies.txt https://youtu.be/xQy13dhzomg
+[INFO] preflight failed (1); will try direct download.
+» yt-dlp --no-playlist -f bestaudio/best --extract-audio --audio-format mp3 --write-info-json --restrict-filenames --download-archive tools/logs/yt_archive_kumuyi.txt --no-part --no-keep-fragments --extractor-args youtube:player_client=web -o tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s --cookies tools/cookies/youtube.cookies.txt https://youtu.be/xQy13dhzomg[youtube] Extracting URL: https://youtu.be/xQy13dhzomg
+[youtube] xQy13dhzomg: Downloading webpage
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] xQy13dhzomg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+[ERR] yt-dlp failed for https://youtu.be/xQy13dhzomg?si=9ZFjjLCOWUVZUyd5
+Command '['yt-dlp', '--no-playlist', '-f', 'bestaudio/best', '--extract-audio', '--audio-format', 'mp3', '--write-info-json', '--restrict-filenames', '--download-archive', 'tools/logs/yt_archive_kumuyi.txt', '--no-part', '--no-keep-fragments', '--extractor-args', 'youtube:player_client=web', '-o', 'tools/audio/kumuyi/%(extractor_key)s_%(id)s_%(title).80s.%(ext)s', '--cookies', 'tools/cookies/youtube.cookies.txt', 'https://youtu.be/xQy13dhzomg']' returned non-zero exit status 1.
